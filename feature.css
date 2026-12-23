@@ -366,3 +366,71 @@ summary::-webkit-details-marker{display:none}
   details,figure,.timeline>div,.precedent{break-inside:avoid}
   .time,article h2,article h3{break-after:avoid}
 }
+
+/* Case comparisons and individual findings */
+.ways-in{display:flex;align-items:center;flex-wrap:wrap;column-gap:24px}
+#compare{padding-block:30px 24px;border-top:1px solid var(--line);scroll-margin-top:12px}
+.pair-header{display:flex;justify-content:space-between;align-items:center;gap:18px}
+.pair-header h2{font-size:clamp(1.7rem,3vw,2.25rem)}
+.pair-header .select{width:min(45%,445px)}
+#paired{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-block:22px 9px}
+#paired section{border:1px solid var(--line);border-radius:5px;background:#fff;display:flex;flex-direction:column;align-items:flex-start;padding:24px}
+#paired .status{margin-bottom:14px}
+#paired h3{font-size:1.48rem;margin-bottom:5px}
+#paired .position{margin-bottom:15px;color:var(--muted);font-size:1rem}
+#paired .position+p{font-size:1.1rem;margin-bottom:10px}
+#paired .citations{margin-top:auto}
+.open-person{display:flex;align-items:center;min-height:42px;margin-top:8px;font-weight:620}
+.search-evidence{display:flex;align-items:center;color:var(--muted);gap:7px;cursor:pointer;min-height:39px}
+.search-evidence input{margin:0;width:17px;height:17px;accent-color:var(--link)}
+#entries .citations{margin-top:8px;row-gap:2px}
+#entries .citations a{padding-block:3px}
+#entries .finding{color:var(--gold);margin-top:20px}
+.record .detail{border-inline-start:1px solid var(--line);padding-inline-start:8%}
+.record .detail ul{margin-top:7px}
+.record .detail li{font-size:1rem}
+.record .procedure{padding-block-start:16px;border-top:1px solid var(--line);margin-top:18px}
+.record .procedure h4{font-size:.84rem;color:var(--muted);margin-bottom:6px}
+.record .procedure p{color:#3a504c;font-size:1rem}
+.record .warning{margin-top:17px;font-size:1rem}
+.connections{display:flex;align-items:flex-start;gap:6%;margin:0 28px;padding:17px 0 18px;border-top:1px solid var(--line);line-height:1.72}
+.connections h5{font-size:.92rem;color:var(--muted);font-weight:630;margin-bottom:3px}
+.comparison{flex:1}
+.chapter{width:33%}
+.profile[open] summary{border-inline-start:3px solid var(--link)}
+[dir=rtl] .record :is(h4,p,li),[dir=rtl] .connections,[dir=rtl] .identity .second{letter-spacing:0}
+[dir=rtl] .record :is(p,li),[dir=rtl] .connections{line-height:1.82}
+[dir=rtl] .record .procedure p{line-height:1.8}
+.identity,.position,.basis,.detail,.comparison,.chapter{min-width:0;overflow-wrap:anywhere}
+@media(min-width:901px){
+  .profile summary{grid-template-columns:minmax(0,1.05fr) minmax(0,1.1fr) minmax(188px,.63fr) 34px}
+  .record{grid-template-columns:1fr 1fr;gap:4%}
+}
+@media(max-width:900px){
+  .toolrow{flex-wrap:wrap;gap:3px 18px}
+  .search-evidence{order:2;flex-basis:100%}
+  .pair-header{flex-direction:column;align-items:stretch}
+  .pair-header .select{width:100%}
+}
+@media(max-width:730px){
+  .ways-in{gap:0 20px}
+  .ways-in a{margin-top:12px;white-space:normal;min-height:34px}
+  #paired{grid-template-columns:1fr;gap:12px}
+  #paired section{padding:18px 16px 13px}
+  #paired h3{font-size:1.3rem}
+  #paired .position+p{font-size:1.02rem}
+  #compare{padding-block:23px 15px}
+  .record .detail{border-inline-start:none;padding-inline-start:0;border-top:1px solid var(--line);padding-top:19px}
+  .record{gap:19px}
+  .connections{margin-inline:14px;flex-direction:column;gap:13px;padding-block:14px}
+  .chapter{width:100%}
+  .connections a{display:inline-block;max-width:100%;padding-block:2px}
+  .toolrow{gap:0 12px}
+  .record .procedure{padding-top:14px}
+  .record h4{font-size:.84rem}
+  .row-links>a{padding-block:7px}
+}
+@media(max-width:390px){
+  .connections{margin-inline:12px}
+  .row-links{column-gap:10px}
+}
