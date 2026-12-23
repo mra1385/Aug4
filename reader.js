@@ -1005,7 +1005,7 @@ async function json(path) {
 }
 
 async function start() {
-  const [documentData,insets] = await Promise.all([json('book.json'), json('margins.json')])
+  const [documentData,insets] = await Promise.all([json('book.json?v=d6e914463d'), json('margins.json')])
   book = documentData
   margins = insets
   total = book.sizes.length
