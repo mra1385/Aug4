@@ -775,6 +775,11 @@ function fromURL() {
   mode = ['en','ar','both'].includes(state.get('view')) ? state.get('view') : (narrow.matches ? lang('en','ar'):'both')
   remember(false)
   render()
+  if (state.has('q')) {
+    input.value = state.get('q').slice(0,160)
+    if (view === 'search') search()
+    openSearch()
+  }
   if (previous && !fit) {
     scrollToPart(enPane,previous.en)
     scrollToPart(arPane,previous.ar)

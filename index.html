@@ -8,8 +8,9 @@
 <link rel="icon" href="book.svg">
 <link rel="preload" href="fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="reader.css?v=12">
-<script type="module" src="reader.js?v=12"></script>
+<link rel="stylesheet" href="reader.css?v=13">
+<link rel="stylesheet" href="nav.css">
+<script type="module" src="reader.js?v=13"></script>
 </head>
 <body>
 <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -67,6 +68,11 @@
     <button id="about" aria-label="About this edition" data-label="عن هذه النسخة"><svg><use href="#info"/></svg></button>
   </div>
 </header>
+<nav class="site-nav" aria-label="Sections" data-label="أقسام الموقع">
+  <a href="./" aria-current="page"><svg aria-hidden="true"><use href="#split"/></svg><span data-ar="القرار">Reader</span></a>
+  <a href="case.html"><svg aria-hidden="true"><use href="#ship"/></svg><span data-ar="ماذا حدث؟">What happened</span></a>
+  <a href="people.html"><svg aria-hidden="true"><use href="#scale"/></svg><span data-ar="الأسماء والتهم">People &amp; charges</span></a>
+</nav>
 <div id="workspace">
   <div id="shade" hidden></div>
   <aside id="rail" aria-label="Explore the document" data-label="تصفّح الوثيقة">
@@ -165,44 +171,99 @@
     <details id="readings">
       <summary>Translation notes</summary>
       <p>The English follows the wording and figures on each page. These editorial notes flag selected readings and differences within the scans. They do not resolve conflicts in the evidence.</p>
+      <h3>Terms used in this translation</h3>
+      <p>Judge Tarek Bitar identifies himself as “Investigating Judge at the Judicial Council” (<bdi lang="ar">قاضي التحقيق لدى المجلس العدلي</bdi>) on page <a href="#p=1&amp;view=both">1</a> and signs as “Judicial Investigator” (<bdi lang="ar">المحقق العدلي</bdi>) on page <a href="#p=1525&amp;view=both">1,525</a>. Both titles refer to his role in this case.</p>
+      <p>A “letter rogatory” is a formal judicial request for assistance. In the footnotes, a statement to the investigating judge is distinguished from a preliminary statement.</p>
+      <p>The Arabic uses <bdi lang="ar">الشهيد</bdi> as an honorific for people killed in the blast. The English generally uses “the late” before a name and “killed in the explosion” in accounts of a death.</p>
+      <p>“Indirect intent” translates <bdi lang="ar">القصد الاحتمالي</bdi>. The judge explains foreseeability and acceptance of the risk on pages <a href="#p=1085&amp;view=both">1,085</a> and <a href="#p=1088&amp;view=both">1,088</a>. An order that someone shall not stand trial translates <bdi lang="ar">منع المحاكمة</bdi>. It records the investigating judge’s decision at this stage of the case.</p>
+      <p>Where the context makes clear that a witness is describing the afternoon of 4 August, the English uses a 24-hour clock. Times in reports and recordings may differ.</p>
+      <h3>Names and spellings</h3>
+      <p>The English generally uses one spelling for the same person or business in the narrative. Savaro UK, Savaro BVI and Savaro MI retain their separate designations. A name in a quotation or document title may appear in a different form.</p>
+      <p><b>Pages <a href="#p=252&amp;view=both">252</a>, <a href="#p=274&amp;view=both">274</a>, <a href="#p=852&amp;view=both">852</a>, <a href="#p=1491&amp;view=both">1,491</a></b><br>The master’s surname appears here as Prokochev. The English uses Prokoshev, the spelling in order 7.</p>
+      <p><b>Pages <a href="#p=74&amp;view=both">74</a>, <a href="#p=219&amp;view=both">219</a>, <a href="#p=876&amp;view=both">876</a>, <a href="#p=1293&amp;view=both">1,293</a></b><br>The English uses Briarwood, Aggreko and Treveria. The scans also contain Brairwood, Agrekko and Triveria.</p>
+      <p><b>Pages <a href="#p=845&amp;view=both">845</a>, <a href="#p=863&amp;view=both">863</a>, <a href="#p=865&amp;view=both">865</a>, <a href="#p=869&amp;view=both">869</a></b><br>Agrolend and Argoblend are rendered as Agroblend, Bunketnet as Bunkernet and Dan Bankering as Dan Bunkering.</p>
       <h3>Readings of exhibits</h3>
       <p><b>Page <a href="#p=300&amp;view=both">300</a></b><br>The second label beside the Customs room on the hand-drawn warehouse plan is unclear.</p>
       <p><b>Pages <a href="#p=404&amp;view=both">404</a>, <a href="#p=403&amp;view=both">403</a></b><br>The handwritten date on the plan appears to read 3 September 2020. The preceding page gives that date for the addition of the computer-drawn plan to the file.</p>
       <p><b>Page <a href="#p=702&amp;view=both">702</a></b><br>The end of the WhatsApp message after “Glory be to God” is unclear.</p>
       <p><b>Page <a href="#p=1318&amp;view=both">1,318</a></b><br>The label beneath Warehouse 12 on the aerial photograph is partly obscured and cannot be read with confidence.</p>
+      <p><b>Pages <a href="#p=709&amp;view=both">709</a>, <a href="#p=733&amp;view=both">733</a></b><br>The Arabic transcript reads “<bdi lang="ar">معنا مهدي</bdi>”. The English takes this to mean “We’ve got a sledgehammer” in the context of trying to open the door. The spelling could also refer to someone named Mahdi. The recording would be needed to resolve this.</p>
       <h3>Differences in the source</h3>
+      <p><b>Pages <a href="#p=6&amp;view=both">6</a>, <a href="#p=1509&amp;view=both">1,509</a></b><br>George Jamil Daher’s registry locality is written <bdi lang="ar">عين تراز</bdi> in the opening list and <bdi lang="ar">عين تريز</bdi> in the first order. The English follows each spelling.</p>
       <p><b>Pages <a href="#p=8&amp;view=both">8</a>, <a href="#p=1506&amp;view=both">1,506</a></b><br>The entry for Youssef Fenianos gives 12 October 2021 for the earlier arrest warrant. The later discussion gives 16 September 2021.</p>
+      <p><b>Page <a href="#p=31&amp;view=both">31</a></b><br>The body gives invoice No. 405/SAV/2013. Footnote 47 cites No. 495/SAV/2013. Both entries are dated 20 May 2013.</p>
+      <p><b>Page <a href="#p=39&amp;view=both">39</a></b><br>The passage on financing gives 2,700 tonnes. The description of the sale to FEM on the same page gives 2,750 tonnes.</p>
       <p><b>Pages <a href="#p=41&amp;view=both">41</a>, <a href="#p=42&amp;view=both">42</a></b><br>The purchase of 4,400 tonnes is dated 25 September 2025 in the narrative. Footnote 70 gives 25 September 2013 for the agreement and pro forma invoice.</p>
       <p><b>Pages <a href="#p=44&amp;view=both">44</a>, <a href="#p=1485&amp;view=both">1,485</a></b><br>The narrative gives 26 January 2026 for the agreement. Footnote 74 cites a pro forma invoice dated 26 January 2016.</p>
+      <p><b>Pages <a href="#p=44&amp;view=both">44</a>, <a href="#p=45&amp;view=both">45</a></b><br>Footnote 74 gives the letter of credit number as 00109-01-0121860. Footnote 76 gives 00109-01-21860.</p>
+      <p><b>Pages <a href="#p=56&amp;view=both">56</a>, <a href="#p=57&amp;view=both">57</a></b><br>The text names Sean Wiegand of Lambert Chapman. Footnote 124 gives Wiegland and footnote 126 gives Chapman Lambert.</p>
+      <p><b>Page <a href="#p=63&amp;view=both">63</a></b><br>The Arabic identifies IBSL as the owner of two companies and Marina Psyllou as the owner of IBSL. It then uses “the latter company” when discussing indirect ownership. The reference is ambiguous.</p>
+      <p><b>Pages <a href="#p=70&amp;view=both">70</a>, <a href="#p=751&amp;view=both">751</a></b><br>The charterparty discussion gives 2,755 tonnes and the adjoining narrative gives 2,750. On page 751 the bags have a capacity of 1,000 with no unit specified. Page 70 gives kilograms.</p>
+      <p><b>Pages <a href="#p=76&amp;view=both">76</a>, <a href="#p=77&amp;view=both">77</a></b><br>The ship’s IMO number appears as 863034 in the account and 8630344 in the table.</p>
       <p><b>Page <a href="#p=97&amp;view=both">97</a></b><br>The narrative dates the Rhosus’s arrival at Batumi to 20 September 2020. Footnote 201 gives 20 September 2013.</p>
+      <p><b>Pages <a href="#p=104&amp;view=both">104</a>, <a href="#p=753&amp;view=both">753</a></b><br>Footnotes 216 and 1896 both give the date of the delivery receipt as 18 October 202013.</p>
+      <p><b>Page <a href="#p=128&amp;view=both">128</a></b><br>The date appears as 15 November 0213.</p>
       <p><b>Pages <a href="#p=135&amp;view=both">135</a>, <a href="#p=136&amp;view=both">136</a>, <a href="#p=537&amp;view=both">537</a>, <a href="#p=1240&amp;view=both">1,240</a>, <a href="#p=1279&amp;view=both">1,279</a>, <a href="#p=1502&amp;view=both">1,502</a></b><br>The Customs reply numbered 158/<bdi>سري</bdi>/2020 is dated 10 August 2020 in some citations and 11 August 2020 in others.</p>
+      <p><b>Pages <a href="#p=174&amp;view=both">174</a>, <a href="#p=175&amp;view=both">175</a>, <a href="#p=802&amp;view=both">802</a>, <a href="#p=803&amp;view=both">803</a></b><br>The accounts use “20-inch” for the containers on pages 174 and 802 and “20-foot” on pages 175 and 803.</p>
+      <p><b>Page <a href="#p=195&amp;view=both">195</a></b><br>One delivery is listed as 24,157 tonnes of diesel. The scan shows no decimal point.</p>
+      <p><b>Pages <a href="#p=210&amp;view=both">210</a>, <a href="#p=237&amp;view=both">237</a></b><br>The letter of protest is dated 21 February 2013 in one account and 21 February 2014 in the other.</p>
       <p><b>Pages <a href="#p=243&amp;view=both">243</a>, <a href="#p=1491&amp;view=both">1,491</a></b><br>The year in footnotes 637 and 2769 is printed as “201”. The narrative on page 1,491 gives 13 March 2014.</p>
+      <p><b>Page <a href="#p=289&amp;view=both">289</a></b><br>Footnote 744 quotes Article 434, which refers to “the preceding Article 434”. The reference follows the scan.</p>
+      <p><b>Pages <a href="#p=291&amp;view=both">291</a>, <a href="#p=903&amp;view=both">903</a></b><br>Page 291 gives the area of Warehouse No. 12 in “metres”. The English supplies “square” because the passage describes an area, and page 903 gives the same figure in square metres.</p>
+      <p><b>Pages <a href="#p=319&amp;view=both">319</a>, <a href="#p=325&amp;view=both">325</a></b><br>The account on page 319 gives container No. TRIU558038/7. The heading on page 325 gives TRIU5580347 and the text below it gives TRIU55803447.</p>
       <p><b>Pages <a href="#p=331&amp;view=both">331</a>, <a href="#p=1135&amp;view=both">1,135</a></b><br>Both passages give the Army letter of 18 August 2009 as No. 4872 in the main text. Footnotes 849 and 2390 give No. 4873.</p>
       <p><b>Pages <a href="#p=416&amp;view=both">416</a>, <a href="#p=1471&amp;view=both">1,471</a>, <a href="#p=1403&amp;view=both">1,403</a>, <a href="#p=1408&amp;view=both">1,408</a></b><br>The references to Official Gazette No. 23 give 20 March 1967 on the first two pages and 20 March 1997 on the other two.</p>
+      <p><b>Pages <a href="#p=435&amp;view=both">435</a>, <a href="#p=461&amp;view=both">461</a></b><br>The last meeting of the coordination committee is dated 14 September 2017 in one passage and 14 July 2017 in the other.</p>
+      <p><b>Pages <a href="#p=467&amp;view=both">467</a>, <a href="#p=469&amp;view=both">469</a></b><br>The text calls Karim Farsoun a witness on page 467 and a defendant on page 469. The English preserves that change in designation.</p>
+      <p><b>Page <a href="#p=470&amp;view=both">470</a></b><br>The narrative dates the certificate to 28 October 2014. Footnote 1279 gives 28 January 2014.</p>
       <p><b>Pages <a href="#p=511&amp;view=both">511</a>, <a href="#p=1376&amp;view=both">1,376</a></b><br>The passages about the report of 18 April 2016 read “approximately 27 tonnes”. Page 1,376 later refers to the order to discharge 2,755 tonnes.</p>
+      <p><b>Page <a href="#p=536&amp;view=both">536</a></b><br>The account of the unloading gives 21 December 2013 and cites a letter dated 21 February 2014. Both dates are as printed.</p>
+      <p><b>Pages <a href="#p=545&amp;view=both">545</a>, <a href="#p=549&amp;view=both">549</a>, <a href="#p=1206&amp;view=both">1,206</a>, <a href="#p=1209&amp;view=both">1,209</a></b><br>The first of three letters from Minister Fenianos is dated 18 December 2017 on pages 545 and 1,206 and 18 February 2017 on pages 549 and 1,209.</p>
+      <p><b>Pages <a href="#p=546&amp;view=both">546</a>, <a href="#p=547&amp;view=both">547</a>, <a href="#p=1207&amp;view=both">1,207</a>, <a href="#p=1208&amp;view=both">1,208</a></b><br>The narrative gives 7 February 2018 for the referral. Footnotes 1432 and 2497 give 7 February 2017.</p>
       <p><b>Pages <a href="#p=551&amp;view=both">551</a>, <a href="#p=1210&amp;view=both">1,210</a></b><br>The two descriptions of the enclosures to a draft letter dated 12 February 2019 give different dates for forwarding Omar Tarabah’s application. Page 551 gives 7 February 2018 and page 1,210 gives 7 February 2020.</p>
       <p><b>Pages <a href="#p=588&amp;view=both">588</a>, <a href="#p=589&amp;view=both">589</a>, <a href="#p=600&amp;view=both">600</a></b><br>The author often separates individual pages of testimony with hyphens. The English reads the pairs in footnotes 1516, 1517, and 1544 as separate page numbers. The punctuation alone does not establish whether the intervening pages were intended.</p>
+      <p><b>Pages <a href="#p=589&amp;view=both">589</a>, <a href="#p=591&amp;view=both">591</a></b><br>Ziad al-Ouf’s appearance before State Security is dated 29 May 2020 in one account and 28 May 2020 in the other.</p>
       <p><b>Page <a href="#p=595&amp;view=both">595</a></b><br>The account gives 2,750 tonnes in a reply and 2,755.5 tonnes in the document described on the same page.</p>
+      <p><b>Pages <a href="#p=599&amp;view=both">599</a>, <a href="#p=619&amp;view=both">619</a></b><br>The bid for maintenance work on Warehouse No. 12 is given as 6,660,000 Lebanese pounds on page 599 and 6,600,000 on page 619.</p>
+      <p><b>Pages <a href="#p=675&amp;view=both">675</a>, <a href="#p=722&amp;view=both">722</a></b><br>The distance from the fire station to Warehouse No. 12 is given as about 130 metres in the testimony and about 700 metres in the later account.</p>
+      <p><b>Pages <a href="#p=685&amp;view=both">685</a>, <a href="#p=726&amp;view=both">726</a>, <a href="#p=1023&amp;view=both">1,023</a>, <a href="#p=1025&amp;view=both">1,025</a></b><br>Report No. 506/302 is dated 14 April 2020 in footnote 1714 and in the footnotes on pages 1,023 and 1,025. Page 726 gives 14 April 2021.</p>
       <p><b>Page <a href="#p=689&amp;view=both">689</a></b><br>The time 18:03:60 appears in both the text and footnote 1728. A separate call is timed at 18:04 in the text and 16:04 in footnote 1730.</p>
+      <p><b>Pages <a href="#p=690&amp;view=both">690</a>, <a href="#p=729&amp;view=both">729</a></b><br>The accounts put the fire brigade vehicles’ departure at 17:52 and 17:57 respectively.</p>
+      <p><b>Pages <a href="#p=752&amp;view=both">752</a>, <a href="#p=753&amp;view=both">753</a>, <a href="#p=104&amp;view=both">104</a>, <a href="#p=195&amp;view=both">195</a></b><br>The quantity spanning pages 752 and 753 is printed as 78627 tonnes of diesel. The English adds a thousands separator. The next sentence refers to 78 tonnes. Pages 104 and 195 give 78.627 tonnes.</p>
       <p><b>Page <a href="#p=806&amp;view=both">806</a></b><br>Footnote 2010 prints the year 2014 twice after the second email date.</p>
       <p><b>Pages <a href="#p=838&amp;view=both">838</a>, <a href="#p=839&amp;view=both">839</a>, <a href="#p=840&amp;view=both">840</a>, <a href="#p=841&amp;view=both">841</a></b><br>The references to copies signed before the investigator give 8 August 2015. The same notes also refer to the investigation report of 10 May 2021.</p>
+      <p><b>Page <a href="#p=899&amp;view=both">899</a></b><br>The narrative gives 27 October 2014. Footnote 2211 gives 17 October 2014.</p>
+      <p><b>Page <a href="#p=904&amp;view=both">904</a></b><br>The FBI report is quoted in English in the Arabic decision. The quotation reads “2754 metric tons”. Its figures and wording have been retained.</p>
+      <p><b>Pages <a href="#p=908&amp;view=both">908</a>, <a href="#p=945&amp;view=both">945</a></b><br>In these passages the Arabic gives the surname as <bdi lang="ar">فرسوم</bdi> (Farsoum). Other references, including the caption on page 908, give <bdi lang="ar">فرسون</bdi> (Farsoun).</p>
+      <p><b>Pages <a href="#p=961&amp;view=both">961</a>, <a href="#p=968&amp;view=both">968</a></b><br>Joseph Merhi’s call to Hassan Sabra about the fire is placed at about 17:45 in the first account and about 17:40 in the second.</p>
+      <p><b>Page <a href="#p=988&amp;view=both">988</a></b><br>The passage from the FBI report is in English in the original. The spelling “measurments” is reproduced as printed.</p>
+      <p><b>Pages <a href="#p=1031&amp;view=both">1,031</a>, <a href="#p=1032&amp;view=both">1,032</a></b><br>The discussion of the 2015 photographs names the expert Olga Kalfayan. The caption on the next page names Olga Donikian. Both names follow the Arabic.</p>
       <p><b>Page <a href="#p=1057&amp;view=both">1,057</a></b><br>The passage quotes the estimated TNT equivalent in kilograms and gives the subsequent result in tonnes of ammonium nitrate. The English retains the printed units without recalculation.</p>
       <p><b>Pages <a href="#p=1075&amp;view=both">1,075</a>, <a href="#p=1077&amp;view=both">1,077</a>, <a href="#p=1083&amp;view=both">1,083</a></b><br>The first two references date Decision No. 23 of the General Assembly of the Court of Cassation to 18 November 1995. Page 1,083 gives 18 December 1995.</p>
+      <p><b>Page <a href="#p=1080&amp;view=both">1,080</a></b><br>The discussion of Article 70 refers to Parliament’s power to indict. In the last paragraph the text refers to the High Council’s power to indict. The translation follows the Arabic in both passages.</p>
       <p><b>Pages <a href="#p=1090&amp;view=both">1,090</a>, <a href="#p=1091&amp;view=both">1,091</a></b><br>Page 1,090 gives 1 January 1961. On the next page the scan reads “او” before the month. That day is marked [unclear] in the English.</p>
+      <p><b>Page <a href="#p=1121&amp;view=both">1,121</a></b><br>The heading repeats “Ziad”. The text uses “Mohammad Ziad al-Ouf”.</p>
+      <p><b>Pages <a href="#p=1131&amp;view=both">1,131</a>, <a href="#p=1137&amp;view=both">1,137</a></b><br>The account dates the referral to 25 August 2013. Footnotes 2386 and 2394 cite file No. 6343 dated 25 August 2003.</p>
       <p><b>Page <a href="#p=1144&amp;view=both">1,144</a></b><br>The main text gives the incomplete date “4 June 202”. Footnote 2406 dates the referral to 4 June 2020.</p>
+      <p><b>Pages <a href="#p=1167&amp;view=both">1,167</a>, <a href="#p=6&amp;view=both">6</a></b><br>The account of George Daher’s assignments names Warehouse No. 12 twice, before and after 2012. The opening list names Warehouse No. 14.</p>
+      <p><b>Page <a href="#p=1176&amp;view=both">1,176</a></b><br>The account of the inspection report gives 5 April 2014. Footnote 2456 gives 5 April 2015 for the referral.</p>
       <p><b>Page <a href="#p=1196&amp;view=both">1,196</a></b><br>The Arabic repeats the words for “the offences under Articles” immediately before Article 547.</p>
       <p><b>Page <a href="#p=1224&amp;view=both">1,224</a></b><br>The body dates the confidential letter to 27 December 2014. Footnote 2514 gives 29 December 2014.</p>
       <p><b>Pages <a href="#p=1234&amp;view=both">1,234</a>, <a href="#p=1236&amp;view=both">1,236</a></b><br>The year of the Rhosus’s arrival in Beirut is printed as 2003 on page 1,234. Page 1,236 gives 19 November 2013.</p>
       <p><b>Pages <a href="#p=1236&amp;view=both">1,236</a>, <a href="#p=1240&amp;view=both">1,240</a></b><br>The passages on the 300 cartons of firecrackers give different years for the register of Warehouse No. 12. The first reads 2012 and the second 2013.</p>
       <p><b>Pages <a href="#p=1240&amp;view=both">1,240</a>, <a href="#p=1243&amp;view=both">1,243</a></b><br>The accounts of Hanna Fares’s inspection tour give 27 October and 27 December 2014 respectively.</p>
+      <p><b>Pages <a href="#p=1263&amp;view=both">1,263</a>, <a href="#p=1264&amp;view=both">1,264</a></b><br>The narrative gives 7 February 2016 for Merhi’s letter. Footnote 2553 gives 27 February 2016.</p>
       <p><b>Pages <a href="#p=1264&amp;view=both">1,264</a>, <a href="#p=1368&amp;view=both">1,368</a>, <a href="#p=510&amp;view=both">510</a>, <a href="#p=511&amp;view=both">511</a></b><br>Footnotes 2554 and 2676 refer the reader to footnote 1365. The Army Command letter of 7 April 2016 appears in footnote 1366. The links follow the numbers as printed.</p>
       <p><b>Pages <a href="#p=1292&amp;view=both">1,292</a>, <a href="#p=575&amp;view=both">575</a></b><br>The title “senior inspector” occurs twice in succession on page 1,292. Page 575 describes the same proposals using the title once.</p>
       <p><b>Page <a href="#p=1318&amp;view=both">1,318</a></b><br>The opening lines read “Monday, 3 April 2020”. The same page goes on to discuss work on 3 and 4 August 2020.</p>
+      <p><b>Page <a href="#p=1348&amp;view=both">1,348</a></b><br>The passage on the report of 18 April 2016 gives roughly 27 tonnes. The preceding paragraph mentions 2,755.5 tonnes.</p>
       <p><b>Pages <a href="#p=1352&amp;view=both">1,352</a>, <a href="#p=1356&amp;view=both">1,356</a></b><br>The quantities printed in these passages are 2,755.55 tonnes and 2,755.5 tonnes respectively.</p>
+      <p><b>Pages <a href="#p=1377&amp;view=both">1,377</a>, <a href="#p=1383&amp;view=both">1,383</a>, <a href="#p=1385&amp;view=both">1,385</a></b><br>The text names Ziad Chammas on page 1,377. It also names Majid Chammas on pages 1,377, 1,383 and 1,385. The English preserves both names.</p>
       <p><b>Page <a href="#p=1431&amp;view=both">1,431</a></b><br>The number 2725 appears a second time at the end of footnote 2725.</p>
+      <p><b>Page <a href="#p=1436&amp;view=both">1,436</a></b><br>The Arabic list of ministers mentions the Minister of Finance twice, using two forms of the title. The English lists the minister once.</p>
       <p><b>Pages <a href="#p=1453&amp;view=both">1,453</a>, <a href="#p=1475&amp;view=both">1,475</a></b><br>Footnotes 2741 and 2750 give 11 April 2015 for the questioning of Major General Saliba as a defendant.</p>
       <p><b>Pages <a href="#p=1497&amp;view=both">1,497</a>, <a href="#p=1499&amp;view=both">1,499</a></b><br>Page 1,497 introduces Jorge Moreira as the purchasing manager. Later on that page and on page 1,499 the author uses “sales manager”.</p>
-      <p><b>Page <a href="#p=1524&amp;view=both">1,524</a></b><br>Order 76 repeats the reference to Articles and refers to the “remaining offences”. Order 77 omits “remaining”.</p>
+      <p><b>Page <a href="#p=1524&amp;view=both">1,524</a></b><br>The Arabic in order 76 repeats the introduction to the list of Articles. The English gives it once. Order 76 refers to the “remaining offences”. Order 77 omits “remaining”, and the English preserves this difference.</p>
     </details>
     </div>
   </div>
