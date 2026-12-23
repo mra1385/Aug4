@@ -1,5 +1,5 @@
 import {ar,t,layout,fmt,byId,icon,person,caseLink,cite,refs,source} from './feature.js'
-import {groups,profiles} from './register.js'
+import {groups,profiles} from './register.js?v=09f2f94af4'
 
 const pick = pair=>pair[ar?1:0]
 const code='https://www.justice.gov.lb/public/uploads/قانون%20العقوبات%20الحالي.pdf'
