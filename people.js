@@ -1,5 +1,5 @@
 import {ar,t,layout,fmt,byId,icon,person,caseLink,cite,refs,source} from './feature.js'
-import {groups,profiles} from './register.js?v=0886e6369c'
+import {groups,profiles} from './register.js?v=b75a1b99c4'
 
 const pick = pair=>pair[ar?1:0]
 const map=new Map(profiles.map(p=>[p.id,p]))
@@ -131,7 +131,7 @@ layout(2,`
   </div>
   <div class="toolrow">
     <p id="results" aria-live="polite"></p>
-    <label class="search-evidence"><input id="allText" type="checkbox">${t('Include evidence and reasoning','البحث أيضاً في الوقائع والتعليل')}</label>
+    <label class="search-evidence"><input id="allText" type="checkbox">${t('Search full profiles','البحث في كامل الملفات')}</label>
     <button id="reset" hidden>${t('Clear filters','إلغاء التصفية')}</button><button id="expand">${t('Expand all','فتح الكل')}</button>
   </div>
   <div id="entries"></div>
@@ -149,12 +149,12 @@ const offenceNames={
   594:t('Additional Penal Code provision','مادة إضافية من قانون العقوبات')
 }
 const art=(label,nums)=>`<li>${label} <bdi dir="ltr">${nums}</bdi></li>`
-function charges({id,articles}){
+function charges({id,articles,decision,decisionPages}){
   const has=n=>articles.includes(n)
-  if(id<=12)return `<p>${t('Bitar ordered that this defendant should not stand trial. He made that decision at the investigation stage.','قرّر البيطار منع المحاكمة في مرحلة التحقيق للأسباب الخاصّة بهذا المدّعى عليه.')}</p>`
+  if(id<=12)return `<p>${t('Order '+fmt(id)+' bars trial on the allegations against this defendant. Bitar made this decision at the investigation stage.','منع البيطار في البند '+fmt(id)+' المحاكمة بالجرائم المسندة إلى هذا المدّعى عليه في مرحلة التحقيق.')}</p>`
   if(id>83)return `<p>${t('Bitar discusses this person in the evidence. The final orders contain no individual charge or decision barring trial for this person.','ورد الاسم في الوقائع. ولا يتضمّن منطوق القرار اتّهاماً أو ظنّاً أو منع محاكمة خاصّاً بهذا الشخص.')}</p>${cite('1509-1525')}`
-  if(id===82)return `<p>${t('The order calls for further inquiries into identity. The felony indictment of FEM appears separately in order 75.','يتعلّق الأمر باستكمال التحرّي عن الهوية. أمّا اتّهام الشركة بجنايات فورد في البند ٧٥ المستقلّ.')}</p>${cite('1498,1524-1525')}`
-  if(id===83)return `<p>${t('An accusation under Article 60 requires a two-thirds majority of all MPs. Trial would be before the High Council. The referral itself makes no finding of criminal responsibility.','يقتضي الاتّهام بموجب المادة ٦٠ موافقة ثلثي مجموع أعضاء مجلس النواب، وتكون المحاكمة أمام المجلس الأعلى. ولا تحسم الإحالة المسؤولية الجزائية.')}</p>${cite('1505-1506,1525')}`
+  if(id===82)return `<p>${t('Order 82 directs further inquiries into Vieira’s identity. The separate felony indictment in order 75 concerns his company, FEM.','يتعلّق الأمر باستكمال التحرّي عن الهوية. أمّا اتّهام الشركة بجنايات فورد في البند ٧٥ المستقلّ.')}</p>${cite('1498,1524-1525')}`
+  if(id===83)return `<p>${pick(decision)}</p>${cite(decisionPages)}`
   if(id>=76)return `<p>${t('Bitar’s reasoning rests on negligence. The order opens by listing six Penal Code misdemeanours.','بنى البيطار تعليله على الإهمال. ويعدّد مطلع البند ستّ جنح من قانون العقوبات.')}</p>
     <ul>${art(t('Unintentional homicide and injury ·','القتل والإيذاء عن غير قصد ·'),'564, 565')}
       ${art(t('Breach of official duty and regulations ·','الإخلال بالواجبات ومخالفة الأنظمة ·'),'373, 770')}
@@ -170,13 +170,28 @@ function charges({id,articles}){
     }
     if(has(166))extra.push(art(t('Code of Military Justice ·','قانون القضاء العسكري ·'),'166'))
   }
-  let body=`<p>${t('Bitar alleges that the defendant foresaw the danger and accepted the risk. Under Article 189 he treats the resulting offences as intentional, even without a plan to cause the blast.','يرى البيطار أنّ المدّعى عليه توقّع الخطر وقبل بالمخاطرة. فاعتبر الجرائم الناتجة مقصودة وفق المادة ١٨٩، ولو لم يكن الانفجار مخطّطاً له.')}</p>
+  let body=`<p>${t('Bitar alleges that the defendant foresaw the possibility of a fatal fire or explosion and accepted that risk. He applies Article 189 on indirect intent, which does not require a plan to cause the blast.','يرى البيطار أنّ المدّعى عليه توقّع احتمال وقوع حريق أو انفجار يودي بحياة أشخاص وقبل بالمخاطرة. وطبّق المادة ١٨٩ المتعلّقة بالقصد الاحتمالي الذي لا يشترط التخطيط للانفجار.')}</p>${cite('1085-1088')}
+    <h5>${t('Felony charges','الجنايات')}</h5>
     <ul>${art(t('Intentional homicide ·','القتل قصداً ·'),547)}
       ${art(t('Injury causing permanent disability ·','الإيذاء المفضي إلى عاهة دائمة ·'),557)}
       ${art(t('Intentional fire offences ·','إضرام النار قصداً ·'),'587–589')}</ul>`
   if(has(210))body+=`<p>${t('Article 210 applies to the entity through conduct on its behalf.','تُطبّق المادة ٢١٠ على الهيئة المعنوية عن الأفعال المرتكبة لحسابها.')}</p>`
   if(extra.length)body+=`<h5>${t('Additional misdemeanours','الجنح الإضافية')}</h5><ul>${extra.join('')}</ul>`
   return body
+}
+
+function jurisdiction(id) {
+  if([27,28,40,61].includes(id)){
+    return `<h5>${t('Why the Judicial Council can hear the case','اختصاص المجلس العدلي')}</h5>
+      <p>${t('Bitar reads Articles 70 and 71 of the Constitution narrowly. He says the homicide, injury, and fire charges go beyond a breach of ministerial duties and fall within the Judicial Council’s jurisdiction.','فسّر البيطار المادتين ٧٠ و٧١ من الدستور تفسيراً ضيّقاً. واعتبر أنّ جرائم القتل والإيذاء وإضرام النار تتجاوز الإخلال بالواجبات الوزارية وتدخل في اختصاص المجلس العدلي.')}</p>${cite('1080-1081')}`
+  }
+  if(id===62||id===63){
+    const explanation=id===62
+      ? t('Article 354 of the Code of Criminal Procedure provides a special court for the public prosecutor at the Court of Cassation. Bitar says that once the case went to the Judicial Council, its exclusive jurisdiction took precedence.','تنصّ المادة ٣٥٤ من أصول المحاكمات الجزائية على هيئة خاصّة لمحاكمة النائب العام التمييزي. ورأى البيطار أنّ إحالة القضية إلى المجلس العدلي جعلت الاختصاص الحصري لهذا المجلس مقدّماً على اختصاص تلك الهيئة.')
+      : t('Bitar says Article 356 of the Code of Criminal Procedure gives the Judicial Council jurisdiction over the acts referred to it regardless of who committed them. Under Article 362 he can therefore question a judge as a defendant.','رأى البيطار أنّ المادة ٣٥٦ من أصول المحاكمات الجزائية تُنيط بالمجلس العدلي النظر في الأفعال المحالة إليه مهما كانت صفة مرتكبيها، وأنّ المادة ٣٦٢ تجيز له استجواب القاضي بصفة مدّعى عليه.')
+    return `<h5>${t('Jurisdiction over judges','صلاحية محاكمة القضاة')}</h5><p>${explanation}</p>${cite('1081-1083')}`
+  }
+  return ''
 }
 
 function procedure(p){
@@ -197,16 +212,32 @@ function procedure(p){
 }
 
 const related=[
- [61,83,12,88],[27,28,25,40],[62,63,4,5],[59,60,62,63],[13,16,17,25],[32,33,77],[31,41,77],
+ [61,83,12,88],[83,60,101,102],[27,28,25,40],[62,63,4,5],[59,60,62,63],[13,16,17,25],[32,33,77],[31,41,77],
  [42,84,47,43],[46,85,48],[11,49,50,51,52],[7,73,74],[6,67,68],[64,65,66],[75,8,82],[69,70,71,72],[10,93],
  [76,14,15,23],[20,1,37,36],[19,22,21],[38,39,110],[29,30,33],[58,12,57],[40,32,33],[4,26,106],[24,13,18],
  [3,89,32],[2,31,33],[34,32,35],[43,44,45,48],[53,54,55,56,57],[58,57,56],[59,107,105,104],[104,62],
  [8,9,75,70],[90,91,61,60],[84,85,87,88],[101,102,103,88],[89,29],[92,73,74],[93,94,86,73],
  [95,8,96],[96,97,111],[98,64,22,110],[99,100,68],[108,109,5,45],[28,102,27],[23,14,21],[65,67,68],[7,10,93],
- [18,16,17],[37,38,39],[26,25,13],[46,59],[42,52,50],[61,101,102],[68,21,39]
+ [18,16,17],[60,88,83],[37,38,39],[26,25,13],[46,59],[42,52,50],[61,101,102],[68,21,39]
 ]
+function passage(words, pages){
+  return `<p>${pick(words)}</p>${cite(pages)}`
+}
+
+function finding(p){
+  const {id,reason,pages}=p
+  let label=t('Grounds for indictment','أسباب الاتّهام')
+  if(id>83) label=t('How this fits the case','الصلة بالقضية')
+  else if(id===83) label=t('Why Bitar referred the matter to Parliament','أسباب الإحالة إلى مجلس النواب')
+  else if(id===82) label=t('What Bitar ordered','ما قرّره البيطار')
+  else if(id<=12) label=t('Why Bitar barred trial','أسباب منع المحاكمة')
+  else if(id>=76) label=t('Why Bitar found negligence','أساس المسؤولية عن الإهمال')
+  return `<h4 class="finding">${label}</h4>${passage(reason,pages)}`
+}
+
 function row(p) {
-  const {id,name,role,evidence,sources,reason,pages,order,chapter}=p
+  const {id,name,role,context,contextPages,evidence,sources,followup,followupPages,order,chapter}=p
+  const charged=id>=13 && id<=77
   const similar=[...new Set(related.filter(ids=>ids.includes(id)).flat())].filter(i=>i!==id).slice(0,5)
   return `<details id="entry-${id}" class="profile" data-id="${id}">
     <summary>
@@ -220,15 +251,21 @@ function row(p) {
     </summary>
     <div class="record">
       <div class="basis">
-        <h4>${t('What the record shows','ما ورد في الملف')}</h4>
-        <p>${pick(evidence)}</p>${cite(sources)}
-        <h4 class="finding">${id>83?t('How this fits the case','الصلة بالقضية'):id>77?t('Why a separate order?','لماذا إجراء مستقلّ؟'):id<13?t('Why Bitar barred trial','أسباب منع المحاكمة'):id>=76?t('Why Bitar found negligence','لماذا اعتبر البيطار أنّ هناك إهمالاً؟'):t('Grounds for indictment','أسباب الاتّهام')}</h4>
-        <p>${pick(reason)}</p>${cite(pages)}
+        <h4>${t('Role in the case','الدور في القضية')}</h4>
+        ${passage(context,contextPages)}
+        <h4>${id===83?t('State Security’s warning','تحذير أمن الدولة'):t('Evidence and testimony','الأدلّة والإفادات')}</h4>
+        ${passage(evidence,sources)}
+        ${id===83?`<h4>${t('The presidency’s account and the follow-up','رواية الرئاسة والمتابعة')}</h4>`:''}
+        ${followup?passage(followup,followupPages):''}
+        ${charged?finding(p):''}
         ${id===77?`<p class="warning">${order77} <a href="${source(1524,77,'ar')}">${t('Read the Arabic wording','قراءة النصّ العربي')}</a></p>`:''}
       </div>
       <div class="detail">
-        <h4>${id>83?t('Procedural status','الوضع الإجرائي'):id<13||id>77?t('Outcome','النتيجة'):t('Charges and legal basis','التهم والأساس القانوني')}</h4>
+        ${charged?'':finding(p)}
+        <h4>${charged?t('Charges and legal basis','التهم والأساس القانوني'):id===83?t('What Bitar ordered sent to Parliament','ما أمر البيطار بإرساله إلى مجلس النواب'):t('Procedural status','الوضع الإجرائي')}</h4>
         ${charges(p)}
+        ${id<=77?cite(p.orderPages):''}
+        ${jurisdiction(id)}
         ${procedure(p)}
       </div>
     </div>
@@ -257,7 +294,10 @@ function compareCases(){
     return `<section>
       <span class="status ${outcome(id)}">${status(id)}</span>
       <h3>${person(id,...p.name)}</h3><p class="position">${pick(p.role)}</p>
-      <p>${pick(p.reason)}</p>${cite(p.pages)}
+      ${passage(p.context,p.contextPages)}
+      ${passage(p.evidence,p.sources)}
+      ${p.followup?passage(p.followup,p.followupPages):''}
+      ${finding(p)}
       <a class="open-person" href="#entry-${id}">${t('Read the full profile','قراءة الملف الكامل')}</a>
     </section>`
   }).join('')
@@ -290,8 +330,8 @@ const rows=profiles.map(p=>{
   if(type==='felony')terms.push('intentional homicide indirect intent fire injury قتل قصد احتمالي حريق إيذاء')
   if(type==='lesser')terms.push('negligence negligent homicide fire injury إهمال قتل خطأ حريق إيذاء')
   if(p.articles.includes(554))terms.push('misdemeanours misdemeanor جنح')
-  const haystack=clean([...terms,el.querySelector('.detail > p').textContent].join(' '))
-  const fullText=clean([...p.evidence,...p.reason,...(p.history||[])].join(' '))
+  const haystack=clean(terms.join(' '))
+  const fullText=clean([...p.context,...p.evidence,...(p.followup||[]),...p.reason,...(p.decision||[]),...(p.history||[])].join(' '))
   return {el,type,haystack,fullText,group:p.group,orders,articles:p.articles}
 })
 const category=byId('group')

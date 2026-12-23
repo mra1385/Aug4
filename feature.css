@@ -434,3 +434,23 @@ summary::-webkit-details-marker{display:none}
   .connections{margin-inline:12px}
   .row-links{column-gap:10px}
 }
+
+/* Give longer passages a readable measure and keep each citation with its text. */
+@media(min-width:901px){
+  .profile .record{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);column-gap:4.5%}
+}
+#entries .record h4:not(:first-child){margin-top:21px}
+#entries .record h4:first-child{margin-top:0}
+#entries .record .citations+p{margin-top:14px}
+#entries .record .detail h5{margin:19px 0 6px}
+.record .basis p,#paired section>p:not(.position){text-wrap:pretty}
+.record .detail p{font-size:1.025rem}
+#paired .citations{margin:7px 0 16px;row-gap:2px}
+#paired section>p:not(.position){margin-bottom:0;font-size:1.045rem;line-height:1.6}
+#paired .finding{color:var(--gold);border-top:1px solid var(--line);width:100%;padding-top:17px;margin:2px 0 8px}
+#paired .open-person{margin-top:auto}
+[dir=rtl] #paired section>p:not(.position){line-height:1.82}
+@media(max-width:730px){
+  .record .basis p,#paired section>p:not(.position){font-size:1.025rem}
+  #entries .record .citations{column-gap:10px}
+}
