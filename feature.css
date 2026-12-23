@@ -54,9 +54,9 @@ footer nav a:hover{text-decoration:underline}
 .hero,.people-intro{display:grid;grid-template-columns: .99fr 1.06fr;align-items:center;gap:6%;padding-block:clamp(40px,4.8vw,74px)}
 .lead h1,.people-intro h1{margin:19px 0 22px}
 .lead p,.people-intro>div>p{font-size:clamp(1.15rem,1.47vw,1.34rem);line-height:1.53;color:#3c524e;max-width:51ch;text-wrap:pretty}
-.hero-links,.hero-links a,.next a,#searchBook a{display:flex;align-items:center}
+.hero-links,.hero-links a,.next>a,#searchBook a{display:flex;align-items:center}
 .hero-links{margin-top:28px;gap:26px;font-size:1rem;font-weight:620}
-.hero-links a:first-child,#searchBook a,.next a{background:var(--link);color:white;border-radius:5px;min-height:46px;padding:10px 19px;gap:10px;text-decoration:none;font-weight:600}
+.hero-links a:first-child,#searchBook a,.next>a{background:var(--link);color:white;border-radius:5px;min-height:46px;padding:10px 19px;gap:10px;text-decoration:none;font-weight:600}
 .hero-links a:first-child:hover,#searchBook a:hover{background:#083e35}
 .photo{display:block;position:relative;width:100%;cursor:zoom-in;border-radius:3px;background:#e6ebe8;overflow:hidden}
 .photo img{display:block;width:100%;height:auto}
@@ -77,14 +77,19 @@ figcaption,#caption{margin-top:10px;justify-content:space-between;line-height:1.
 .abstract h2{font-size:1.45rem;margin-bottom:10px}
 .abstract p{font-size:1.08rem;line-height:1.51;color:#324c46}
 .reading{display:grid;grid-template-columns:23% minmax(0,744px);gap:8%;align-items:start;margin-top:68px}
-.chapters{position:sticky;top:32px}
-.chapters nav{display:grid;margin-top:20px}
-.chapters nav a{padding:9px 17px;border-inline-start:2px solid #d2ded8;text-decoration:none;color:var(--muted);font-weight:540;font-size:1.045rem}
+.chapters{position:sticky;top:24px}
+.chapters nav{display:grid;margin-top:16px}
+.chapters nav a{padding:8px 15px;border-inline-start:2px solid #d2ded8;text-decoration:none;color:var(--muted);font-weight:540;font-size:1.045rem}
 .chapters nav a[aria-current],.chapters nav a:hover{border-color:var(--link);color:var(--link);background:linear-gradient(to right,#e9f1ec,transparent);font-weight:650}
 [dir=rtl] .chapters nav a[aria-current]{background:linear-gradient(to left,#e9f1ec,transparent)}
-.note{margin-top:26px;font-size:1rem;line-height:1.5;color:var(--muted);max-width:235px}
+.note{margin-top:22px;font-size:1rem;line-height:1.5;color:var(--muted);max-width:235px}
 .note .citations{margin-top:10px}
+.mobile-source{display:none}
+.next .citations,.next .ref{color:#eff5f1}
 #chaptersButton{display:none}
+@media(min-width:916px){
+  .chapters{max-height:calc(100dvh - 48px);overflow-y:auto}
+}
 article section{scroll-margin-top:44px}
 article section+section,.next{margin-top:52px;padding-top:48px;border-top:1px solid var(--line)}
 article h2{margin-top:13px;margin-bottom:22px}
@@ -107,20 +112,23 @@ dd{font-size:1.1rem;line-height:1.55}
 .repairs .photo{aspect-ratio:1.12}
 .blast .photo{aspect-ratio:1.8}
 .bags .photo{aspect-ratio:1.39}
-.timeline{padding-inline-start:7px;margin-block:42px}
-.timeline>div{position:relative;border-inline-start:1px solid #bbcfc6;padding:0 0 34px 0;padding-inline-start:30px}
+.breaches .photo{aspect-ratio:1.65}
+.timeline{padding-inline-start:7px;margin-block:32px}
+.timeline>div{position:relative;border-inline-start:1px solid #bbcfc6;padding:0 0 40px 0;padding-inline-start:30px}
 .timeline>div:last-child{padding-bottom:0;border-color:transparent}
 .timeline>div::before{content:"";position:absolute;inset-inline-start:-7px;top:5px;width:9px;height:9px;background:#fdfdfb;border:2px solid #a67837;box-shadow:0 0 0 5px var(--paper);border-radius:50%}
-.time{font-size:1rem;letter-spacing:.04em;font-variant-numeric:tabular-nums}
-.time:lang(ar){direction:rtl;unicode-bidi:plaintext}
+.time{display:block;font-size:.94rem;letter-spacing:.065em;font-variant-numeric:tabular-nums}
+.time:lang(ar){font-size:1rem}
 .timeline h3{margin:7px 0 11px}
+.timeline .citations{column-gap:7px;row-gap:3px;margin-top:12px}
+.timeline p+p{margin-top:13px}
 .next{padding:37px;border:0;border-radius:5px}
 .next .eyebrow,.test .eyebrow{color:#f2cf8b}
 .next .eyebrow::before,.test .eyebrow::before{background:#cfa862}
 .next h2,.test h2{color:white}
 .next p,.test p{font-size:1.12rem;color:#e0ece8;line-height:1.53}
-.next a{display:inline-flex;background:#eff5f1;color:#123c36;margin-top:22px}
-.next a:hover{background:#fff}
+.next>a{display:inline-flex;background:#eff5f1;color:#123c36;margin-top:22px}
+.next>a:hover{background:#fff}
 #viewer{width:max-content;max-width:95vw;margin:auto;border:0;border-radius:6px;padding:16px;background:white}
 #viewer::backdrop{background:#001c1bed}
 body:has(#viewer[open]){overflow:hidden}
@@ -232,6 +240,8 @@ summary::-webkit-details-marker{display:none}
   .hero-links{gap:17px}
 }
 @media(max-width:915px){
+  .mobile-source{display:block;font-size:1rem;line-height:1.6;color:var(--muted);padding-top:22px}
+  .mobile-source:lang(ar){line-height:1.86}
   .mast{display:grid;grid-template-columns:1fr auto;gap:0;min-height:0}
   .site-nav{grid-column:1/-1;grid-row:2;gap:8vw;border-top:1px solid #ffffff2b}
   .site-nav svg{display:block}
@@ -286,7 +296,14 @@ summary::-webkit-details-marker{display:none}
   .pair .ref{display:block;margin-top:6px}
   .pair .photo>span{width:32px;height:32px;bottom:6px;inset-inline-end:6px}
   .pair .photo svg{width:17px}
-  .timeline>div{padding-inline-start:20px}
+  .timeline{margin-block:25px}
+  .timeline>div{padding-inline-start:19px;padding-bottom:32px}
+  .timeline .citations{column-gap:6px}
+  .timeline .citations svg{display:none}
+  .chapters nav a{min-height:44px}
+  .breaches{grid-template-columns:1fr;gap:22px}
+  .breaches figcaption{display:flex}
+  .breaches .ref{margin:0}
   .next,.test,#searchBook{padding:22px}
   .test h2{font-size:1.54rem}
   .test p{font-size:1.04rem}
@@ -346,5 +363,6 @@ summary::-webkit-details-marker{display:none}
   .hero figure{max-width:70%;margin:20px auto}
   .test,.next,header{background:white;color:var(--ink)}
   .test :is(h2,p),.next :is(h2,p),.brand{color:inherit}
-  details,figure{break-inside:avoid}
+  details,figure,.timeline>div,.precedent{break-inside:avoid}
+  .time,article h2,article h3{break-after:avoid}
 }
