@@ -1,9 +1,9 @@
 import {ar,t,layout,fmt,byId,icon,person,caseLink,cite,refs,source} from './feature.js'
-import {groups,profiles} from './register.js?v=9f8160dcc7'
+import {groups,profiles} from './register.js?v=2de057e936'
 
 const pick = pair=>pair[ar?1:0]
 const map=new Map(profiles.map(p=>[p.id,p]))
-const countContext=profiles.filter(p=>p.id>83).length
+const countEvidence=profiles.filter(p=>p.outcome==='evidence').length
 const chapters={
   voyage:['The original shipment','شحنة النيترات'],
   beirut:['The Jordanian team','فريق المسح الأردني'],
@@ -37,40 +37,53 @@ const law=`
       t(`Orders 13–75 cover 56 people and seven entity entries. Bitar applies Article 210 to acts by officers or employees on an entity’s behalf. Two Savaro registrations have separate orders even though Bitar describes one as a continuation of the other. Of the 63, 46 also face misdemeanour counts. For ${person(32,'Merhi','مرعي')}, the three-year time limit for prosecuting misdemeanours had passed. The ten-year limit for felonies still allowed a trial.`,
         `تتناول البنود ١٣ إلى ٧٥ ستة وخمسين شخصاً وسبعة قيود لكيانات. وتنسب المادة ٢١٠ إلى الهيئة المعنوية الأفعال المرتكبة لحسابها. ولتسجيلين من سافارو بندان رغم وصف أحدهما بأنه استمرار للآخر. وأضيفت جنح إلى ٤٦ من القيود الـ٦٣. وسقطت بعض الجنح بمرور الزمن كما في ${person(32,'Merhi','قضية مرعي')} حيث اعتمد البيطار ثلاث سنوات للجنح وعشراً للجنايات.`),'1273-1274,1486-1487,1510-1524')}
     ${section('What the orders decide','ما الذي قرّره المحقّق العدلي؟',
-      t('Bitar first investigated the allegations against each defendant. His final orders say which charges should go to trial and which cases should end at this stage. Bitar excluded terrorism and deliberate sinking. Orders 78 and 79 concern arrest warrants for defendants already counted. Order 80 refers earlier decisions to Judicial Inspection. Order 81 directs trial before the Judicial Council.',
-        'الاتهام يحيل القضية إلى المحاكمة. أمّا منع المحاكمة فيضع حدّاً للملاحقة في هذه المرحلة لأسباب تختلف من حالة إلى أخرى. واستبعد البيطار الإرهاب والإغراق المتعمّد. وتتناول البنود ٧٨ و٧٩ مذكّرات توقيف لأشخاص سبق احتسابهم، والبند ٨٠ إحالة قرارات سابقة إلى التفتيش القضائي، والبند ٨١ المحاكمة أمام المجلس العدلي.'),'1084,1506-1509,1524-1525')}
+      t('A person listed as a defendant faced a formal accusation. Orders 1–12 bar trial for those defendants. Orders 13–76 send specific charges to trial. Order 77 contains conflicting language. Bitar excluded terrorism and deliberate sinking. Orders 78 and 79 concern arrest warrants for defendants already counted. Order 80 refers earlier decisions to Judicial Inspection. Order 81 directs trial before the Judicial Council.',
+        'سبق الادّعاء على مَن مُنعت محاكمتهم في البنود ١ إلى ١٢. وتحيل البنود ١٣ إلى ٧٦ مدّعى عليهم إلى المحاكمة بتهم محدّدة، فيما يلتبس منطوق البند ٧٧. واستبعد البيطار الإرهاب والإغراق المتعمّد. وتتناول البنود ٧٨ و٧٩ مذكّرات توقيف لأشخاص سبق احتسابهم، والبند ٨٠ إحالة قرارات سابقة إلى التفتيش القضائي، والبند ٨١ المحاكمة أمام المجلس العدلي.'),'1084,1506-1510,1524-1525')}
     ${section('Warrants and earlier releases','مذكّرات التوقيف وإخلاء السبيل',
       t(`Bitar says only the investigating judge could authorise the releases of 25 January 2023. Order 78 calls for 12 defendants to return to custody. Order 79 reissues warrants against ${person(40,'Khalil','خليل')} and ${person(28,'Fenianos','فنيانوس')} after the prosecutor suspended enforcement of the earlier warrants. A warrant alone does not tell us whether an arrest took place.`,
         `يرى البيطار أنّ إخلاءات السبيل في ٢٥ كانون الثاني ٢٠٢٣ كانت من صلاحية المحقّق العدلي وحده. وأمر البند ٧٨ بإعادة ١٢ مدّعى عليه إلى التوقيف. وجدّد البند ٧٩ مذكّرتَي توقيف ${person(40,'Khalil','خليل')} و${person(28,'Fenianos','فنيانوس')} بعد وقف النيابة العامة تنفيذهما. ويقتصر الدليل على ما ورد في القرار ولا يحدّد وضع أيّ شخص اليوم.`),'1506-1509,1524')}
   </div>`
 
-function outcome(i) {
-  if (i<=12) return 'closed'
-  if (i<=75) return 'felony'
-  if (i<=77) return 'lesser'
-  if (i<=83) return 'separate'
-  return 'context'
+function outcome(id){
+  if(id<=12)return 'closed'
+  if(id<=76)return 'charged'
+  if([77,82,83].includes(id))return 'separate'
+  return map.get(id).outcome
 }
 const labels={
-  all:t('All entries','كل الأسماء'),felony:t('Felony indictments','اتهام بجنايات'),
-  lesser:t('Misdemeanours only','جنح فقط'),closed:t('No trial ordered','منع المحاكمة'),
-  separate:t('Separate orders','قرارات مستقلّة'),context:t('Named in evidence','أسماء أخرى')
+  all:t('All entries','كلّ الأسماء'),
+  charged:t('Indicted or charged','اتّهام أو ظنّ'),
+  closed:t('Trial barred','منع المحاكمة'),
+  explained:t('Not charged, with an explanation','عدم الملاحقة مع التعليل'),
+  evidence:t('Named in the evidence','ورد الاسم في الأدلّة'),
+  separate:t('Other orders','قرارات أخرى')
 }
-function status(i){
-  if(i===83)return t('Parliamentary referral','إحالة إلى مجلس النواب')
-  if(i===82)return t('Identity inquiry','تحرٍّ عن الهوية')
-  if(i===10)return t('Case closed · deceased','منع المحاكمة · وفاة')
-  if(i===77)return t('Conflicting wording*','التباس في النص*')
-  if(i>83)return t('Named in evidence','ورد في الوقائع')
-  if(i>=13&&i<=75)return map.get(i).articles.includes(554)?t('Felonies and misdemeanours','جنايات وجنح'):t('Felonies only','جنايات فقط')
-  return labels[outcome(i)]
+function status(id){
+  if(id===83)return t('Parliamentary referral','إحالة إلى مجلس النواب')
+  if(id===82)return t('Inquiry into identity','تحرٍّ عن الهوية')
+  if(id===77)return t('Trial status unclear','التباس بشأن المحاكمة')
+  if(id===76)return t('Charged · misdemeanours only','ظنّ بجنح فقط')
+  if(id>=13&&id<=75)return map.get(id).articles.includes(554)?t('Indicted · felonies and misdemeanours','اتّهام بجنايات وظنّ بجنح'):t('Indicted · felonies only','اتّهام بجنايات فقط')
+  if(id===10)return t('Trial barred · deceased','منع المحاكمة · وفاة')
+  return labels[outcome(id)]
 }
-const order77=t(`<strong>Order 77 has conflicting wording.</strong> Bitar first charges Assaad Tfaili with six misdemeanours, then says he should face no trial for the offences attributed to him. In order 76, the word “remaining” makes clear that only the other allegations were dropped. Order 77 omits that word. We count Tfaili among the two negligence cases based on Bitar’s reasoning on pages 1,336–1,337, but the order leaves it unclear whether he will stand trial.`,
-  `<strong>يلتبس منطوق البند ٧٧.</strong> يبدأ بالظنّ في أسعد طفيلي بستّ جنح، ثم يمنع محاكمته بالجرائم المسندة إليه من دون كلمة «سائر» الواردة في البند ٧٦. ويدعم التعليل في الصفحتين ١٣٣٦ و١٣٣٧ المسؤولية عن الإهمال. احتُسب هذا البند ضمن الحالتين مع بقاء أثره القانوني ملتبساً.`)
+const order77=t(`<strong>Order 77 has conflicting wording.</strong> Bitar first charges Assaad Tfaili with six misdemeanours, then says he should face no trial for the offences attributed to him. In order 76, the word “remaining” makes clear that only the other allegations were dropped. Order 77 omits that word. Bitar’s reasoning on pages 1,336–1,337 supports a negligence charge. Because the order leaves the question of trial open, this directory lists Tfaili separately.`,
+  `<strong>يلتبس منطوق البند ٧٧.</strong> يبدأ بالظنّ في أسعد طفيلي بستّ جنح، ثم يمنع محاكمته بالجرائم المسندة إليه من دون كلمة «سائر» الواردة في البند ٧٦. ويدعم التعليل في الصفحتين ١٣٣٦ و١٣٣٧ المسؤولية عن الإهمال. ولأنّ صياغة البند لا تحسم مسألة إحالته إلى المحاكمة، يرد اسمه في الدليل ضمن القرارات الأخرى.`)
 const chips=Object.entries(labels).map(([key,label])=>{
   const count=profiles.filter(p=>key==='all'||outcome(p.id)===key).length
-  return `<button type="button" data-filter="${key}" aria-pressed="${key==='all'}"><strong>${fmt(count)}${key==='lesser'?'<sup>*</sup>':''}</strong><span>${label}</span></button>`
+  return `<button type="button" data-filter="${key}" aria-pressed="${key==='all'}"><strong>${fmt(count)}</strong><span>${label}</span></button>`
 }).join('')
+const otherOrders=t(
+  `Three orders are listed separately. Bitar sent Parliament documents concerning ${person(83,'Michel Aoun','ميشال عون')} and ordered further inquiries into ${person(82,'Nuno Vieira’s','نونو فييرا')} identity. ${person(77,'Assaad Tfaili’s','أسعد طفيلي')} order lists charges but leaves trial uncertain.`,
+  `ترد ثلاثة قرارات على حدة. أحال البيطار مستندات تخصّ ${person(83,'Michel Aoun','ميشال عون')} إلى مجلس النواب، وأمر باستكمال التحري عن هويّة ${person(82,'Nuno Vieira','نونو فييرا')}. أمّا البند الخاصّ بـ${person(77,'Assaad Tfaili','أسعد طفيلي')} فيعدّد جنحاً من دون أن يحسم بوضوح مسألة المحاكمة.`)
+const outcomeNotes={
+  all:otherOrders,
+  charged:t('Bitar found grounds for criminal charges and ordered trial before the Judicial Council. This includes 63 felony indictments and one case involving misdemeanours alone. Only the trial court can decide guilt.','رأى البيطار أنّ الأدلّة تبرّر الملاحقة وأمر بالمحاكمة أمام المجلس العدلي. وتشمل هذه الفئة ٦٣ بند اتّهام بجنايات وبنداً واحداً يقتصر على جنح. ويعود للمحكمة وحدها الفصل في الإدانة.'),
+  closed:t('Each was formally accused during the investigation. In orders 1–12, Bitar decided that none of the allegations against these defendants should go to trial.','سبق الادّعاء على كلّ من يرد اسمه هنا. وفي البنود من ١ إلى ١٢، قرّر البيطار منع المحاكمة عن هؤلاء المدّعى عليهم في جميع الجرائم المنسوبة إليهم.'),
+  explained:t('These people faced no charges. Bitar explains why their knowledge, duties, or actions did not establish criminal responsibility for the explosion.','لم يُدّعَ على هؤلاء الأشخاص. وشرح البيطار لماذا لا يترتّب على ما عرفوه أو ما فعلوه أو ما يدخل في صلاحيّاتهم أيّ مسؤوليّة جزائية عن الانفجار.'),
+  evidence:t('The indictment mentions these people in testimony, correspondence, or other evidence. Bitar makes no individual finding on their criminal responsibility.','وردت هذه الأسماء في الإفادات أو المراسلات أو غيرها من الأدلّة. ولم يبتّ البيطار في المسؤولية الجزائية لأيّ منهم.'),
+  separate:otherOrders
+}
 const queryLabel=t('Search names, roles, or articles','ابحث بالاسم أو الصفة أو رقم المادة')
 const comparisons=[
   [61,12,t('Warnings to Diab and Machnouk','التحذيرات التي تلقّاها دياب والمشنوق')],
@@ -82,7 +95,9 @@ const comparisons=[
   [7,73,t('The ship’s master and operator','ربّان السفينة ومشغّلها')],
   [8,75,t('The employee and the buyer','الموظّف والشركة المشترية')],
   [61,83,t('The prime minister and the president','رئيس الحكومة ورئيس الجمهورية')],
-  [2,33,t('Keeping records and directing Customs','مسك السجلّات وإدارة الجمارك')]
+  [2,33,t('Keeping records and directing Customs','مسك السجلّات وإدارة الجمارك')],
+  [112,12,t('Salam and Machnouk received the same warning','سلام والمشنوق تلقّيا التحذير نفسه')],
+  [112,114,t('A finding about Salam and a letter addressed to Berri','ما خلص إليه البيطار بشأن سلام والكتاب الموجّه إلى بري')]
 ]
 const compareTitle=t('Why outcomes differed','لماذا اختلفت القرارات؟')
 layout(2,`
@@ -90,7 +105,7 @@ layout(2,`
   <div>
     <div class="eyebrow">${t('The indictment  ·  21 December 2026','منطوق القرار  ·  ٢١ كانون الأول ٢٠٢٦')}</div>
     <h1>${t('People &amp; charges','الأسماء والتهم')}</h1>
-    <p>${t('Bitar’s 63 felony indictments cover 56 people and seven entries for organisations. Two orders list only misdemeanours, one with conflicting wording. Twelve defendants face no trial. Separate orders concern Michel Aoun and Nuno Vieira.','تشمل بنود الاتهام الـ٦٣ بجنايات ٥٦ شخصاً وسبعة قيود لهيئات معنوية. واقتصر بندان على جنح مع التباس في صياغة أحدهما، ومُنعت المحاكمة عن ١٢ مدّعى عليه. وخصّ ميشال عون ونونو فييرا بإجراءين مستقلّين.')}</p>
+    <p>${t('Bitar’s 63 felony indictments cover 56 people and seven entries for organisations. He sent one further defendant to trial on misdemeanours alone and barred trial for 12 defendants. Where Bitar brought no charges, the profiles show whether he explained why or simply mentioned the person in the evidence.','تشمل بنود الاتّهام بجنايات ٥٦ شخصاً وسبعة قيود لهيئات معنوية. وأحال البيطار مدّعى عليه آخر إلى المحاكمة بجنح فقط ومنع المحاكمة عن ١٢ مدّعى عليه. وبين من لم يلاحقهم، يميّز الدليل بين من شرح البيطار سبب انتفاء مسؤوليّتهم ومن وردت أسماؤهم في الأدلّة من دون أن يبتّ في مسؤوليّتهم.')}</p>
     <p class="caveat">${t('These are Judge Bitar’s allegations and decisions at the indictment stage. Only a trial can establish guilt. Custody details reflect the record as of 21 December 2026.','هذه خلاصة ما نسبه القاضي البيطار إلى المعنيين وما قرّره في مرحلة الاتهام. ويبقى الفصل في الإدانة للمحكمة. وتقتصر معلومات التوقيف على ما ورد في القرار الصادر في ٢١ كانون الأول ٢٠٢٦.')}</p>
     <div class="ways-in">
       <a class="find-profile" href="#directory">${icon('search')}${t('Find a person or organisation','البحث عن شخص أو جهة')}</a>
@@ -121,7 +136,7 @@ layout(2,`
 <section id="directory" aria-label="${t('Directory','دليل الأسماء')}">
 <div class="wrap">
   <div class="filters" role="group" aria-label="${t('Filter by outcome','التصفية بحسب القرار')}">${chips}</div>
-  <div class="footnote">* ${t('The count includes','يشمل العدد')} ${person(77,'Assaad Tfaili','أسعد طفيلي')}. ${t('Order 77 lists six charges but ends with conflicting wording.','يعدّد البند ٧٧ ستّ جنح ثم يختتم بصياغة ملتبسة.')} <a href="${source(1524,77,'ar')}">${t('Arabic original','النص العربي')}</a></div>
+  <div class="footnote" id="outcomeNote" aria-live="polite"></div>
   <div class="lookup">
     <label class="field">${icon('search')}<input id="name" type="search" aria-label="${queryLabel}" placeholder="${queryLabel}" maxlength="130" autocomplete="off" dir="auto"></label>
     <label class="select"><select id="group" aria-label="${t('Institution or role','الجهة أو الصفة')}">
@@ -137,7 +152,7 @@ layout(2,`
   <div id="entries"></div>
   <div id="searchBook">
     <div><strong>${t('Looking for another name?','تبحث عن اسم آخر؟')}</strong>
-    <p>${t(`The directory covers all 77 defendant entries, two separate orders, and ${fmt(countContext)} other people named in the evidence. Search the full 1,525 pages for other witnesses, officials, and experts.`,`يشمل الدليل البنود الـ٧٧ الخاصة بالمدّعى عليهم وإجراءين مستقلّين و${fmt(countContext)} اسماً آخر ورد في الوقائع. ويمكن البحث في صفحات القرار الـ١٬٥٢٥ عن غيرهم من شهود ومسؤولين وخبراء.`)}</p></div>
+    <p>${t(`This directory covers all 77 defendant entries and the orders concerning Michel Aoun and Nuno Vieira. It also includes people whose roles Bitar examined without bringing charges and ${fmt(countEvidence)} people named in the evidence. Search the full 1,525 pages for other names.`,`يشمل الدليل البنود الـ٧٧ الخاصّة بالمدّعى عليهم والقرارين المتعلّقين بميشال عون ونونو فييرا. ويضمّ أيضاً أشخاصاً شرح البيطار سبب انتفاء مسؤوليّتهم و${fmt(countEvidence)} شخصاً وردت أسماؤهم في الأدلّة من دون البتّ في مسؤوليّتهم. ويمكن البحث في صفحات القرار الـ١٬٥٢٥ عن أسماء أخرى.`)}</p>
     <a id="bookLink" href="./#q=">${icon('reader')}<span></span></a>
   </div>
 </div></section>`)
@@ -152,10 +167,10 @@ const art=(label,nums)=>`<li>${label} <bdi dir="ltr">${nums}</bdi></li>`
 function charges({id,name,pages,articles,decision,decisionPages,history,historyPages,orderPages}){
   const has=n=>articles.includes(n)
   if(id<=12)return passage(history,historyPages+','+orderPages)
-  if(id>83){
-    const outcome=t(`Bitar brought no charges against ${pick(name)}.`,`لم يوجّه البيطار أيّ تهمة إلى ${pick(name)}.`)
-    const explanation=id===101||id===104?'':t(' The indictment gives no separate reason for this.',' ولم يورد القرار تعليلاً خاصّاً لذلك.')
-    return `<p>${outcome}${explanation}</p>${cite('1509-1525')}`
+  if(outcome(id)==='explained')return passage(decision,decisionPages)
+  if(outcome(id)==='evidence'){
+    const statusText=t(`The indictment contains no charge against ${pick(name)} and no individual finding on criminal responsibility.`,`ورد اسم ${pick(name)} في الأدلّة من دون ادّعاء أو قرار بشأن المسؤولية الجزائية.`)
+    return `<p>${statusText}</p>${cite('1509-1525')}`
   }
   if(id===82)return `<p>${t('Bitar indicted FEM, the company Vieira represented (order 75). Order 82 leaves open whether Vieira himself will stand trial.','اتّهم البيطار الشركة التي كان يمثّلها فييرا في البند ٧٥. وبقيت مسألة إحالة فييرا شخصياً إلى المحاكمة مفتوحة في البند ٨٢.')}</p>${cite('1498,1524-1525')}`
   if(id===83)return `<p>${pick(decision)}</p>${cite(decisionPages)}`
@@ -224,9 +239,16 @@ function procedure(p){
 }
 
 const related=[
- [61,83,12,88],[83,60,101,102],[27,28,25,40],[62,63,4,5],[59,60,62,63],[13,16,17,25],[32,33,77],[31,41,77],
- [42,84,47,43],[46,85,48],[11,49,50,51,52],[7,73,74],[6,67,68],[64,65,66],[75,8,82],[69,70,71,72],[10,93],
- [76,14,15,23],[20,1,37,36],[19,22,21],[38,39,110],[29,30,33],[58,12,57],[40,32,33],[4,26,106],[24,13,18],
+ [12,112,61],[59,125,126,107,60],[13,16,17,25],[4,62,5,63],[7,73,74],[26,4,106],[69,70,71,72],[29,30,33],[64,65,66],
+ [112,12,27,113,114,58],[113,114,57,112],[115,118,119,7,10],[116,58,57,60],[117,28,84,85],
+ [119,27,120,4],[120,108,4,25],[121,4,7,96,136],[122,4,5,33,106],
+ [123,25,26,7],[124,16,17,13,111],[125,126,59,60,46],[126,59,105,107],
+ [127,29,30,41,31],[128,45,43,109],[129,29,30,46],[130,131,19,13,22],[131,64,65,22],
+ [132,68,67,6,64],[133,134,70,69,136],[134,136,73,75],[135,69,71,73],[136,71,96,121,111],
+ [137,7,26,25,8],[138,97,29,124,96],[139,140,99,100],
+ [61,83,12,88],[83,60,101,102],[27,28,25,40],[59,60,62,63],[32,33,77],[31,41,77],
+ [42,84,47,43],[46,85,48],[11,49,50,51,52],[6,67,68],[75,8,82],[10,93],
+ [76,14,15,23],[20,1,37,36],[19,22,21],[38,39,110],[58,12,57],[40,32,33],[24,13,18],
  [3,89,32],[2,31,33],[34,32,35],[43,44,45,48],[53,54,55,56,57],[58,57,56],[59,107,105,104],[104,62],
  [8,9,75,70],[90,91,61,60],[84,85,87,88],[101,102,103,88],[89,29],[92,73,74],[93,94,86,73],
  [95,8,96],[96,97,111],[98,64,22,110],[99,100,68],[108,109,5,45],[28,102,27],[23,14,21],[65,67,68],[7,10,93],
@@ -239,17 +261,23 @@ function passage(words, pages){
 function finding(p){
   const {id,reason,pages}=p
   let label=t('Why Bitar brought charges','أسباب الاتّهام')
-  if(id>83) label=t('How this fits the case','الصلة بالقضية')
+  if(outcome(id)==='explained') label=t('Why Bitar did not bring charges','أسباب عدم الملاحقة')
+  else if(outcome(id)==='evidence') label=t('How the evidence relates to the case','صلة هذه الأدلّة بالقضية')
   else if(id===83) label=t('Why Bitar referred the matter to Parliament','أسباب الإحالة إلى مجلس النواب')
   else if(id===82) label=t('What Bitar ordered','ما قرّره البيطار')
-  else if(id<=12) label=t('Why Bitar decided against a trial','أسباب منع المحاكمة')
+  else if(id<=12) label=t('Why Bitar barred trial','أسباب منع المحاكمة')
   else if(id>=76) label=t('Why Bitar found negligence','أساس المسؤولية عن الإهمال')
   return `<h4 class="finding">${label}</h4>${passage(reason,pages)}`
 }
 
 function row(p) {
   const {id,name,role,context,contextPages,evidence,sources,followup,followupPages,order,chapter}=p
-  const charged=id>=13 && id<=77
+  const listsCharges=outcome(id)==='charged'||id===77
+  const heading=outcome(id)==='charged'?t('Charges sent to trial','التهم المحالة إلى المحاكمة'):
+    id===77?t('Charges listed in order 77','الجنح الواردة في البند ٧٧'):
+    id===83?t('What Bitar ordered sent to Parliament','ما أمر البيطار بإرساله إلى مجلس النواب'):
+    id===82?t('Did Bitar order a trial?','هل أحال البيطار فييرا إلى المحاكمة؟'):
+    id<=12?t('Case history and outcome','مسار القضية ونتيجتها'):t('Status in the indictment','الوضع في القرار الاتّهامي')
   const similar=[...new Set(related.filter(ids=>ids.includes(id)).flat())].filter(i=>i!==id).slice(0,5)
   return `<details id="entry-${id}" class="profile" data-id="${id}">
     <summary>
@@ -269,14 +297,14 @@ function row(p) {
         ${passage(evidence,sources)}
         ${id===83?`<h4>${t('The presidency’s account and the follow-up','رواية الرئاسة والمتابعة')}</h4>`:''}
         ${followup?passage(followup,followupPages):''}
-        ${charged?finding(p):''}
+        ${listsCharges?finding(p):''}
         ${id===77?`<p class="warning">${order77} <a href="${source(1524,77,'ar')}">${t('Read the Arabic wording','قراءة النصّ العربي')}</a></p>`:''}
       </div>
       <div class="detail">
-        ${charged?'':finding(p)}
-        <h4>${charged?t('Charges and legal basis','التهم والأساس القانوني'):id===83?t('What Bitar ordered sent to Parliament','ما أمر البيطار بإرساله إلى مجلس النواب'):id<=12?t('Case history and outcome','مسار القضية ونتيجتها'):t('Did Bitar bring charges?','هل وجّه البيطار تهماً؟')}</h4>
+        ${listsCharges?'':finding(p)}
+        <h4>${heading}</h4>
         ${charges(p)}
-        ${charged?cite(p.orderPages):''}
+        ${listsCharges?cite(id===77||p.orderPages.includes('1524')?p.orderPages:p.orderPages+',1524'):''}
         ${jurisdiction(id)}
         ${procedure(p)}
       </div>
@@ -310,6 +338,9 @@ function compareCases(){
       ${passage(p.evidence,p.sources)}
       ${p.followup?passage(p.followup,p.followupPages):''}
       ${finding(p)}
+      ${id===77?`<p class="warning">${order77}</p>`:''}
+      ${outcome(id)==='explained'?passage(p.decision,p.decisionPages):''}
+      ${outcome(id)==='evidence'?charges(p):''}
       <a class="open-person" href="#entry-${id}">${t('Read the full profile','قراءة الملف الكامل')}</a>
     </section>`
   }).join('')
@@ -334,14 +365,18 @@ const rows=profiles.map(p=>{
   if([28,40].includes(p.id))orders.push(79)
   if(orders.length)terms.push('order بند',...orders)
   if(p.articles.length)terms.push('article المادة مواد')
+  if(type==='explained')terms.push('not charged reasons عدم الادعاء تعليل')
+  if(type==='charged')terms.push('indicted or charged محاكمة')
+  if(type==='closed')terms.push('trial barred no trial منع المحاكمة')
+  if(type==='evidence')terms.push('named in the evidence ورد في الوقائع')
   if(p.articles.includes(373))terms.push('breach of official duty الإخلال بالواجبات')
   if(p.articles.includes(770))terms.push('breach of regulations مخالفة الأنظمة')
   if(p.articles.includes(78))terms.push('arms ammunition unsafe storage الأسلحة الذخائر التخزين')
   if(p.articles.includes(594))terms.push('automatic fire suppression fire extinguishing نظام إطفاء تلقائي')
   if(p.articles.includes(172))terms.push('ports harbours المرافئ الموانئ')
   if(p.articles.includes(166))terms.push('military justice القضاء العسكري')
-  if(type==='felony')terms.push('intentional homicide indirect intent fire injury قتل قصد احتمالي حريق إيذاء')
-  if(type==='lesser')terms.push('negligence negligent homicide fire injury إهمال قتل خطأ حريق إيذاء')
+  if(p.articles.includes(547))terms.push('felony felonies intentional homicide indirect intent fire injury جناية جنايات قتل قصد احتمالي حريق إيذاء')
+  if(p.articles.includes(564))terms.push('misdemeanours misdemeanors negligence negligent homicide fire injury جنح إهمال قتل خطأ حريق إيذاء')
   if(p.articles.includes(554))terms.push('misdemeanours misdemeanor جنح')
   const haystack=clean(terms.join(' '))
   const fullText=clean([...p.context,...p.evidence,...(p.followup||[]),...p.reason,...(p.decision||[]),...(p.history||[])].join(' '))
@@ -359,6 +394,7 @@ function updateExpand(){
   expand.textContent=visible().every(r=>r.el.open)?t('Collapse all','إغلاق الكل'):t('Expand all','فتح الكل')
 }
 function show(){
+  byId('outcomeNote').innerHTML=outcomeNotes[chosen]
   const search=clean(query.value)
   const order=search.match(/^(?:order|البند|بند) (?:رقم )?(\d+)$/)
   const article=search.match(/^(?:article|الماده|ماده) (?:رقم )?(\d+)$/)
