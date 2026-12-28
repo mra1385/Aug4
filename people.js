@@ -1,5 +1,5 @@
 import {ar,t,layout,fmt,byId,icon,person,caseLink,cite,refs,source} from './feature.js'
-import {groups,profiles} from './register.js?v=6f12d89686'
+import {groups,profiles} from './register.js?v=180261d30b'
 
 const pick = pair=>pair[ar?1:0]
 const map=new Map(profiles.map(p=>[p.id,p]))
@@ -152,7 +152,11 @@ const art=(label,nums)=>`<li>${label} <bdi dir="ltr">${nums}</bdi></li>`
 function charges({id,articles,decision,decisionPages}){
   const has=n=>articles.includes(n)
   if(id<=12)return `<p>${t('Order '+fmt(id)+' bars trial on the allegations against this defendant. Bitar made this decision at the investigation stage.','منع البيطار في البند '+fmt(id)+' المحاكمة بالجرائم المسندة إلى هذا المدّعى عليه في مرحلة التحقيق.')}</p>`
-  if(id>83)return `<p>${t('Bitar discusses this person in the evidence. The final orders contain no individual charge or decision barring trial for this person.','ورد الاسم في الوقائع. ولا يتضمّن منطوق القرار اتّهاماً أو ظنّاً أو منع محاكمة خاصّاً بهذا الشخص.')}</p>${cite('1509-1525')}`
+  if(id>83){
+    const outcome=t('The final orders contain no charge or ruling barring trial for this person.','لا يتضمّن منطوق القرار اتّهاماً أو ظنّاً أو منع محاكمة خاصّاً بهذا الشخص.')
+    const explanation=id===101||id===104?'':t(' Bitar gives no separate explanation for the absence of charges.',' ولم يورد البيطار تعليلاً مستقلاً لعدم الملاحقة.')
+    return `<p>${outcome}${explanation}</p>${cite('1509-1525')}`
+  }
   if(id===82)return `<p>${t('Order 82 directs further inquiries into Vieira’s identity. The separate felony indictment in order 75 concerns his company, FEM.','يتعلّق الأمر باستكمال التحرّي عن الهوية. أمّا اتّهام الشركة بجنايات فورد في البند ٧٥ المستقلّ.')}</p>${cite('1498,1524-1525')}`
   if(id===83)return `<p>${pick(decision)}</p>${cite(decisionPages)}`
   if(id>=76)return `<p>${t('Bitar’s reasoning rests on negligence. The order opens by listing six Penal Code misdemeanours.','بنى البيطار تعليله على الإهمال. ويعدّد مطلع البند ستّ جنح من قانون العقوبات.')}</p>
