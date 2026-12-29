@@ -1,4 +1,4 @@
-import {t, layout, byId, icon, person, refs, cite} from './feature.js'
+import {t, layout, byId, icon, person, refs, cite} from './feature.js?v=5504bb3e23'
 
 const sections = [
   ['voyage',t('The nitrate shipment','شحنة النيترات'),t('February to October 2013','شباط إلى تشرين الأول ٢٠١٣'),t('The order from Mozambique','طلبية من موزمبيق')],

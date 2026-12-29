@@ -15,3 +15,31 @@ body.mobileSearch>.site-nav{display:none}
 }
 @media(max-width:365px){.site-nav{font-size:.875rem}}
 @media(max-height:480px){body>.site-nav a{min-height:32px}}
+
+/* Keep the four section links available in both writing directions. */
+header .mast .site-nav{gap:clamp(16px,2.15vw,32px)}
+footer .wrap nav{flex-wrap:wrap}
+@media(min-width:916px) and (max-width:1180px){
+  .mast .site-nav a{gap:6px}
+  .mast .site-nav svg{display:none}
+  header .mast{gap:16px}
+  header .mast .site-nav{gap:15px}
+  header .mast .brand small{font-size:.82rem}
+  .mast .language{padding:4px 9px}
+}
+@media(min-width:601px) and (max-width:915px){
+  header .mast .site-nav{justify-content:space-around}
+}
+@media(max-width:600px){
+  header .mast .site-nav{gap:0}
+  header .mast .site-nav a,body>.site-nav a{font-size:.9rem;padding-inline:0}
+  .mast .site-nav:lang(ar) a,body>.site-nav:lang(ar) a{font-size:.835rem}
+}
+@media(max-width:375px){
+  header .mast .site-nav a,body>.site-nav a{font-size:.835rem}
+  header .mast .site-nav:lang(ar) a,body>.site-nav:lang(ar) a{font-size:.78rem}
+}
+@media(max-width:349px){
+  .site-nav a span,.mast .site-nav a{white-space:normal;text-align:center}
+  body>.site-nav a,header .mast .site-nav a{padding:4px;min-width:0}
+}

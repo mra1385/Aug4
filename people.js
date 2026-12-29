@@ -1,4 +1,4 @@
-import {ar,t,layout,fmt,byId,icon,person,caseLink,cite,refs,source} from './feature.js'
+import {ar,t,layout,fmt,byId,icon,person,caseLink,cite,refs,source} from './feature.js?v=5504bb3e23'
 import {groups,profiles} from './register.js?v=ce1cb874dd'
 
 const pick = pair=>pair[ar?1:0]
