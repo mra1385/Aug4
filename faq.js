@@ -1,6 +1,6 @@
 import { ar, t, fmt, layout, byId, icon, refs, cite, person, caseLink } from './feature.js?v=5504bb3e23'
 import { normalize } from './search.js'
-import { questions } from './questions.js?v=6986fc5105'
+import { questions } from './questions.js?v=37a9626feb'
 
 const local = pair => pair[ar ? 1 : 0]
 const title = t('Frequently asked questions', 'أسئلة شائعة')
@@ -75,7 +75,7 @@ function renderQuestion(q,index) {
     const type=section.callout?'aside':'div'
     return `<${type} class="${section.callout?'finding':'passage'}">
       <h4>${local(section.heading)}</h4>
-      <p>${local(section.body)}</p>
+      ${local(section.body).split('\n\n').map(paragraph=>`<p>${paragraph}</p>`).join('')}
       ${cite(section.pages)}
       ${exhibits[index+'.'+(i+1)] || ''}
     </${type}>`

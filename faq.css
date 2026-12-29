@@ -59,6 +59,7 @@
 .copy-link svg,.close-answer svg{width:17px;height:17px}
 .answer p{font-size:1.175rem;line-height:1.67;color:#243d39;text-wrap:pretty;overflow-wrap:anywhere}
 .answer p:lang(ar){font-size:1.07rem;line-height:2.02}
+.answer p+p{margin-top:.85em}
 .answer .short{font:500 1.35rem/1.55 var(--serif);letter-spacing:-.01em;color:var(--pine);margin:3px 0 0}
 .answer .short:lang(ar){font:570 1.14rem/1.98 "Noto Arabic",sans-serif;letter-spacing:0}
 .answer h4{display:block;font:625 1.3rem/1.4 var(--serif);text-transform:none;color:var(--pine);letter-spacing:-.018em;margin:0 0 7px}
