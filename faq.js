@@ -1,6 +1,6 @@
 import { ar, t, fmt, layout, byId, icon, refs, cite, person, caseLink } from './feature.js?v=5504bb3e23'
 import { normalize } from './search.js'
-import { questions } from './questions.js?v=30669d3087'
+import { questions } from './questions.js?v=6986fc5105'
 
 const local = pair => pair[ar ? 1 : 0]
 const title = t('Frequently asked questions', 'أسئلة شائعة')

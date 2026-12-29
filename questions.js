@@ -43,18 +43,6 @@ export const questions = [
           "لجأت الشركة الموزمبيقية إلى القضاء لوقف دفع المصرف ثمن البضاعة التي لم تصل. وعاين مدير مشترياتها الأكياس المتضرّرة في بيروت في ٢٨ تشرين الأول ٢٠١٤. وفي تسوية ١٠ نيسان ٢٠١٥ وافقت على إعادة حقوقها في الحمولة العالقة إلى «سافارو» مقابل تزويدها بكمية بديلة. وتتبّع البيطار وصول الشحنة البديلة أيضاً إلى موزمبيق."
         ],
         "pages": "891-892,1484-1486,1496-1498"
-      },
-      {
-        "heading": [
-          "Why the dates look odd",
-          "لماذا يختلف التاريخان؟"
-        ],
-        "body": [
-          "The captain signed the bill on 23 September 2013, four days before loading ended. Bitar relates the early date to shipping and payment deadlines. The Rhosus sailed from Batumi on 27 September.",
-          "وقّع القبطان بوليصة الشحن في ٢٣ أيلول ٢٠١٣، قبل اكتمال التحميل بأربعة أيام. ويربط البيطار تقديم التاريخ بمهل عقد النقل والاعتماد المصرفي. وأبحرت «روسوس» من باتومي في ٢٧ أيلول."
-        ],
-        "pages": "37-39,72,885",
-        "callout": true
       }
     ]
   },
@@ -104,15 +92,14 @@ export const questions = [
       },
       {
         "heading": [
-          "Why did the Beirut form say “Nil” when the ship was full?",
-          "لماذا وردت عبارة «لا شيء» في بيان البضائع المفرّغة رغم وجود الحمولة؟"
+          "What the ship declared on arrival",
+          "ما الذي صرّح به وكيل السفينة عند وصولها؟"
         ],
         "body": [
-          "The Rhosus arrived off Beirut on the evening of 20 November 2013. The form in question listed goods to be unloaded in Beirut. The agent had declared the nitrate separately as cargo passing through the port. The ship was scheduled to pick up goods here and unload nothing.",
-          "وصلت «روسوس» قبالة بيروت مساء ٢٠ تشرين الثاني ٢٠١٣. وكان البيان المعنيّ مخصّصاً للبضائع التي ستُفرّغ في بيروت. وصرّح الوكيل بالنيترات على حدة كبضاعة عابرة. وكان من المقرّر أن تحمّل السفينة بضاعة في بيروت من دون أن تفرّغ شيئاً."
+          "The shipping records match that plan. When the Rhosus arrived off Beirut on 20 November 2013, its agent had already declared the nitrate as cargo passing through the port. On a separate form listing only goods to be unloaded in Beirut, the agent wrote “Nil”. The ship was there to collect the Jordanian equipment.",
+          "تتوافق مستندات الشحن مع هذه الخطّة. فعندما وصلت «روسوس» قبالة بيروت في ٢٠ تشرين الثاني ٢٠١٣، كان وكيلها قد صرّح بالنيترات كبضاعة عابرة. وفي بيان منفصل يقتصر على البضائع المقرّر تفريغها في بيروت، دوّن عبارة «لا شيء». فقد جاءت السفينة لتحميل المعدّات الأردنية."
         ],
-        "pages": "130-134,1501-1502",
-        "callout": true
+        "pages": "130-134,1501-1502"
       }
     ]
   },
@@ -159,18 +146,6 @@ export const questions = [
           "تفسّر حسابات المشغّل حاجته إلى إيراد إضافي. ولم يتبيّن وجود معرفة مسبقة بين الوسطاء المحلّيين والشركة الأردنية من جهة، والمشغّل وأصحاب العلاقة بشحنة النيترات من جهة أخرى. ولاحقاً قاضى الوكيل المشغّل لتحصيل مستحقّاته، وسعت الشركة البائعة إلى نقل النيترات بوسائل أخرى."
         ],
         "pages": "884-894"
-      },
-      {
-        "heading": [
-          "How strong is that conclusion?",
-          "ما حدود هذا الاستنتاج؟"
-        ],
-        "body": [
-          "The surviving records support a commercial reason for the stop. They cannot reproduce every exchange that led to it. Bitar draws his conclusion from the sequence of independently documented events, including the efforts to leave.",
-          "تدعم المستندات المتوافرة وجود سبب تجاري للتوقّف، مع بقاء جزء من المراسلات مفقوداً. ويستند البيطار في جزمه إلى تسلسل وقائع وثّقتها مصادر مستقلّة، ومنها محاولات المغادرة."
-        ],
-        "pages": "107-108,893-894",
-        "callout": true
       }
     ]
   },
@@ -220,14 +195,14 @@ export const questions = [
       },
       {
         "heading": [
-          "When storage cost more than the cargo",
-          "حين تجاوزت رسوم التخزين قيمة البضاعة"
+          "Why the British buyer withdrew",
+          "لماذا انسحب المشتري البريطاني؟"
         ],
         "body": [
-          "By September 2015 the port put storage charges at about $560,000. Savaro’s lawyer estimated that the goods were worth about $100,000. The port did not grant the requested waiver, and the British buyer withdrew.",
-          "بحلول أيلول ٢٠١٥، قدّرت إدارة المرفأ رسوم التخزين بنحو ٥٦٠ ألف دولار، في حين قدّر محامي «سافارو» قيمة البضاعة بنحو ١٠٠ ألف دولار. ولم يحصل الإعفاء المطلوب، فانسحب المشتري البريطاني."
+          "By September 2015 the port put the storage bill at about $560,000. Savaro’s lawyer valued the damaged cargo at about $100,000. Savaro asked the port to reduce or waive the charges. The port did not grant the request, and the buyer concluded that shipping the nitrate out would cost more than it could recover.",
+          "بحلول أيلول ٢٠١٥ قدّرت إدارة المرفأ رسوم التخزين بنحو ٥٦٠ ألف دولار، فيما قدّر محامي «سافارو» قيمة البضاعة المتضرّرة بنحو ١٠٠ ألف دولار. طلبت «سافارو» تخفيض الرسوم أو الإعفاء منها. ولم تستجب الإدارة لطلبها، فخلص المشتري إلى أنّ إعادة شحن النيترات ستكلّفه أكثر ممّا يمكنه تحصيله من بيعها."
         ],
-        "pages": "476-495,892",
+        "pages": "490-495,892",
         "callout": true
       },
       {
@@ -236,10 +211,21 @@ export const questions = [
           "لماذا اتُّهمت الجهات التجارية رغم ذلك؟"
         ],
         "body": [
-          "Bitar says the operator, Igor Grechushkin, and his company remained responsible for fire and explosion damage until the importer received the cargo. That handover never took place. He also says FEM and then Savaro each had the right to remove the nitrate and knew how badly it was stored. He bases the charges against them on leaving that danger in place, even though he accepts the commercial explanation for coming to Beirut.",
+          "Bitar says the ship’s operator, Igor Grechushkin, and his company remained responsible for fire and explosion damage until the importer received the cargo. That handover never took place. The Mozambican buyer, FEM, held the right to remove the nitrate and later transferred that right to Savaro. Bitar says both companies knew how badly the cargo was stored. He charged them over their failure to remove it.",
           "يرى البيطار أنّ المشغّل إيغور غريتشوشكين وشركته ظلّا مسؤولين عن أضرار الحريق والانفجار إلى حين تسلّم المستورد البضاعة، وهو ما لم يحصل. كما اعتبر أنّ الشركة الموزمبيقية، ثمّ «سافارو»، كان لكلّ منهما في حينه حقّ إخراج النيترات وعلم بسوء تخزينها. وبنى اتّهام هذه الجهات على ترك الخطر قائماً مع اقتناعه بالتفسير التجاري للمجيء إلى بيروت."
         ],
         "pages": "1486-1489,1497-1498,1522-1524"
+      },
+      {
+        "heading": [
+          "Why the captain’s case was different",
+          "لماذا اختلف وضع القبطان؟"
+        ],
+        "body": [
+          "The captain, Borys Prokoshev, and his three remaining crew members left under a court order issued on 25 August 2014, before the port unloaded the nitrate in October. Bitar barred trial for Prokoshev because he had no part in the unloading decision and no authority over storage.",
+          "غادر القبطان بوريس بروكوشيف والبحّارة الثلاثة الباقون بموجب قرار قضائي صدر في ٢٥ آب ٢٠١٤، أي قبل تفريغ النيترات في تشرين الأول. وخلص البيطار إلى أنّ القبطان لم يشارك في قرار التفريغ ولم تكن له سلطة على تخزين البضاعة، فقرّر منع المحاكمة عنه."
+        ],
+        "pages": "1087,1494-1495,1510"
       }
     ]
   },
@@ -250,8 +236,8 @@ export const questions = [
       "ما الذي يورده القرار من أدلّة على صلة «حزب الله» بالنيترات؟"
     ],
     "summary": [
-      "The indictment attributes no role to Hezbollah in buying the nitrate, bringing it to Beirut, keeping it there, or removing it. Bitar examines several claims underlying that allegation. The published decision contains no separate assessment of the party’s activities.",
-      "لا ينسب القرار الاتهامي إلى «حزب الله» دوراً في شراء النيترات أو جلبها إلى بيروت أو إبقائها في المرفأ أو إخراجها منه. ويبحث البيطار في وقائع أساسية تقوم عليها هذه الفرضية، من دون أن يفرد في القرار المنشور بحثاً مستقلاً في نشاط الحزب."
+      "The indictment attributes no role to Hezbollah in buying the nitrate, bringing it to Beirut, keeping it there, or removing it. Bitar examines who arranged the voyage, who chose the warehouse, and whether anyone took bags out. The published decision gives no separate account of what inquiries, if any, he made into Hezbollah itself.",
+      "لا ينسب القرار الاتهامي إلى «حزب الله» دوراً في شراء النيترات أو جلبها إلى بيروت أو إبقائها في المرفأ أو إخراجها منه. ويبحث البيطار في هويّة من رتّب الرحلة ومن اختار العنبر، وفي احتمال إخراج أكياس منه. ولا يفصّل القرار المنشور إجراءات تحقيق تخصّ الحزب نفسه، إن وُجدت."
     ],
     "sections": [
       {
@@ -286,18 +272,6 @@ export const questions = [
           "بحث البيطار في طريقة فتح الأبواب، وسجلّات إدخال البضائع وإخراجها، وشكل رصّات الأكياس في صور متعاقبة. وخلص إلى أنّ أيّ كيس لم يُخرَج. تمسّ هذه الخلاصة مباشرةً فرضية سحب جهة ما النيترات من العنبر. ويتناول السؤال السابع حدود الصور والثغرات الأمنية."
         ],
         "pages": "906-907,931-935,941-947,954"
-      },
-      {
-        "heading": [
-          "What can we say about the investigation itself?",
-          "ماذا نعرف عن نطاق التحقيق؟"
-        ],
-        "body": [
-          "The decision explains why Bitar rejected a planned delivery to Lebanon and a deliberate explosion. It does not document which inquiries, if any, he directed specifically at Hezbollah. The published reasoning cannot establish how extensively that separate question was pursued.",
-          "يشرح القرار أسباب استبعاد البيطار إيصال الشحنة إلى لبنان بموجب خطّة مسبقة وتفجيرها عمداً. أمّا إجراءات التحقيق التي استهدفت «حزب الله» تحديداً، إن وُجدت، فلا يفصّلها النصّ المنشور. لذلك يتعذّر من خلاله تقدير مدى التوسّع في هذا الجانب."
-        ],
-        "pages": "893-894,954,1084",
-        "callout": true
       }
     ]
   },
@@ -344,18 +318,6 @@ export const questions = [
           "حتى لو كانت الصفقة حقيقية، يبقى السؤال عمّا جرى بعد الوصول. بحث البيطار ذلك عبر سجلّات التفريغ وحالة الأبواب وصور الأكياس، وخلص إلى أنّ الشحنة أُدخلت إلى العنبر ١٢ ولم تُخرَج منه أكياس لاحقاً. ولا يمكن الاستدلال من تقديرات الكمية التي انفجرت على تسلّم أيّ جهة للكمية الباقية."
         ],
         "pages": "895-897,943-954,1066-1068"
-      },
-      {
-        "heading": [
-          "The limit of the finding",
-          "حدود ما حسمه القرار"
-        ],
-        "body": [
-          "The judge reaches conclusions about this sale, this voyage, and access to this warehouse. The decision contains no separate finding on the alleged manufacture or use of barrel bombs in Syria.",
-          "تتناول استنتاجات القاضي هذه الصفقة وهذه الرحلة وإمكان الدخول إلى هذا العنبر. ولا يتضمّن القرار بحثاً مستقلاً في فرضية تصنيع البراميل المتفجّرة أو استخدامها في سوريا."
-        ],
-        "pages": "756-759,893-894,954",
-        "callout": true
       }
     ]
   },
@@ -416,14 +378,14 @@ export const questions = [
       },
       {
         "heading": [
-          "Could someone have taken loose nitrate?",
-          "هل أمكن أخذ نيترات من كيس مفتوح؟"
+          "Could someone have taken nitrate from an open bag?",
+          "هل كان ممكناً أخذ نيترات من كيس مفتوح؟"
         ],
         "body": [
-          "Photographs taken years apart cannot measure the contents of each bag between visits. The evidence is strongest on the difficulty of moving whole bags. The report identifies no theft of loose material and provides no repeated weighing that could exclude every small loss.",
-          "لا تقيس الصور المتباعدة زمنياً محتوى كلّ كيس بين معاينة وأخرى. والدليل أقوى في مسألة صعوبة نقل أكياس كاملة. لم يحدّد القرار واقعة سرقة نيترات سائبة، ولم يعرض قياسات وزن متكرّرة تسمح باستبعاد كلّ نقص ضئيل."
+          "State Security saw bags open at the top. Bitar relied on the positions of the stacks to conclude that no bags had left. The photographs show where the bags stood, but they cannot tell us how much each bag contained between inspections. The investigation identified no instance of someone taking loose nitrate.",
+          "عاين أمن الدولة أكياساً مفتوحة من الأعلى. واستند البيطار إلى ثبات مواقع الأكياس ليخلص إلى أنّ أحداً لم يُخرج أيّ كيس من العنبر. وتُظهر الصور مواضع الأكياس، لكنّها لا تتيح قياس محتوى كلّ كيس بين معاينة وأخرى. ولم يحدّد التحقيق واقعة أُخذت فيها نيترات من كيس مفتوح."
         ],
-        "pages": "584,931,943,954",
+        "pages": "584,931,943-947,954",
         "callout": true
       }
     ]
@@ -474,12 +436,12 @@ export const questions = [
       },
       {
         "heading": [
-          "Was over a thousand tonnes missing?",
-          "هل فُقد أكثر من ألف طنّ؟"
+          "Does the gap between the shipment and the blast estimate prove theft?",
+          "هل يثبت الفارق بين حجم الشحنة والكمية التي انفجرت حصول سرقة؟"
         ],
         "body": [
-          "Subtracting the Lebanese range leaves 1,084 to 1,417 tonnes outside the estimated detonation. Some nitrate could have burned, broken down, scattered, or dissolved in seawater. Investigators found solid blocks near the silos. Those findings establish that some survived. They cannot account for every tonne or turn the difference into a measure of theft.",
-          "يترك طرح التقدير اللبناني من أصل الشحنة ما بين ١٬٠٨٤ و١٬٤١٧ طنّاً خارج الكمية المقدّر انفجارها. وقد يكون قسم منها احترق أو تحلّل أو تناثر أو ذاب في مياه البحر. وعُثر على كتل صلبة قرب الإهراءات تثبت بقاء جزء من النيترات. ولا تتيح المعطيات تتبّع كلّ طنّ أو احتساب الفارق على أنّه كمية مسروقة."
+          "The Lebanese estimate leaves a difference of 1,084 to 1,417 tonnes between the original shipment and the amount that detonated. Some nitrate burned, broke down, or scattered. Some may have dissolved in seawater. Investigators found solid blocks near the silos. The experts could not account for every tonne. The difference alone cannot establish whether anyone stole nitrate or how much.",
+          "إذا طرحنا تقدير الخبراء اللبنانيين للكمية التي انفجرت من أصل الشحنة البالغة ٢٬٧٥٠ طنّاً، يبقى فارق يتراوح بين ١٬٠٨٤ و١٬٤١٧ طنّاً. وأوضح الخبراء أنّ قسماً من النيترات احترق أو تحلّل أو تناثر، وربّما ذاب بعضه في مياه البحر. وعثر المحقّقون على كتل صلبة قرب الإهراءات. وتعذّر تحديد مصير كلّ طنّ، ولا يمكن من هذا الفارق وحده استنتاج حصول سرقة أو تحديد كمّيتها."
         ],
         "pages": "1066-1068,1073-1074",
         "callout": true
@@ -532,15 +494,14 @@ export const questions = [
       },
       {
         "heading": [
-          "Why Maalouf did not face trial",
-          "لماذا مُنعت المحاكمة عن معلوف؟"
+          "Why Bitar decided that Maalouf should not stand trial",
+          "لماذا قرّر البيطار منع المحاكمة عن معلوف؟"
         ],
         "body": [
-          "Bitar found that Maalouf could entrust the technical choice to the state agencies responsible for dangerous goods. He distinguishes what the judge authorised from the way officials carried it out and orders that Maalouf not stand trial.",
-          "اعتبر البيطار أنّ معلوف استطاع أن يعهد بالاختيار الفنّي إلى أجهزة الدولة المختصّة بالبضائع الخطرة. وميّز بين مضمون الإذن القضائي والطريقة التي نفّذته بها الإدارات، وقرّر منع المحاكمة عن معلوف."
+          "Bitar says Maalouf could rely on the state agencies with the expertise to assess a storage site. Once the state took custody of the nitrate, it had a duty to guard it and protect the public. The judge’s supervisory role did not transfer that duty to him. In the fourth order of the indictment, Bitar decided that Maalouf should not stand trial.",
+          "رأى البيطار أنّ من حقّ معلوف أن يترك اختيار مكان التخزين لأجهزة الدولة التي تملك الخبرة اللازمة لتقييمه. وحين تسلّمت الدولة النيترات، وقع عليها واجب حراستها ودرء خطرها عن الناس. وبقي هذا الواجب على عاتقها في ظلّ إشراف القاضي على الحراسة القضائية. لذلك قرّر البيطار في البند الرابع منع المحاكمة عن معلوف."
         ],
-        "pages": "1464-1468,1509",
-        "callout": true
+        "pages": "1464-1468,1509"
       }
     ]
   },
@@ -590,8 +551,8 @@ export const questions = [
       },
       {
         "heading": [
-          "What could have changed immediately?",
-          "ما الذي كان ممكناً فوراً؟"
+          "What could officials do while they waited to remove the nitrate?",
+          "ما الذي أمكن فعله لحماية الناس ريثما تُنقل النيترات؟"
         ],
         "body": [
           "Even while the ownership and cost disputes continued, port management and Customs could separate the firecrackers and other combustible goods, guard the warehouse, and control repairs. Bitar treats the failure to take these precautions as a separate contribution to the disaster.",
@@ -637,26 +598,25 @@ export const questions = [
       },
       {
         "heading": [
-          "What Bitar expected next",
-          "ماذا كان يتعيّن فعله بحسب البيطار؟"
+          "The warning that reached the Army commander",
+          "التحذير الذي وصل إلى قائد الجيش"
+        ],
+        "body": [
+          "On 18 April 2016, eleven days after the Army’s reply, Marwan Eid, the Army officer in charge of port security, reported that the nitrate was still there. A ship carrying ammunition for the Army was due to arrive, adding to the danger. Army Intelligence forwarded Eid’s warning and a summary dated 21 April to Army commander Jean Kahwaji. Bitar says Kahwaji read the summary.",
+          "في ١٨ نيسان ٢٠١٦، بعد أحد عشر يوماً على جواب الجيش، أفاد رئيس جهاز أمن المرفأ مروان عيد بأنّ النيترات لا تزال في المرفأ، محذّراً من خطر إضافي مع اقتراب وصول سفينة تحمل ذخائر للجيش. وأحالت مديرية المخابرات إلى قائد الجيش جان قهوجي تقرير عيد وخلاصة معلومات مؤرّخة في ٢١ نيسان. ويذكر البيطار أنّ قهوجي اطّلع على الخلاصة."
+        ],
+        "pages": "512-515,1368-1369,1379-1380"
+      },
+      {
+        "heading": [
+          "What Bitar says Army Command could still have done",
+          "ما الذي بقي في وسع قيادة الجيش فعله برأي البيطار؟"
         ],
         "body": [
           "He says Command should have demanded the missing storage assessment, verified that the goods were separated, and followed through on removal. It could have alerted the defence minister, sought a Cabinet decision, or brought in a specialist company. The limits of one Army directorate did not exhaust the options available to the institution.",
           "يرى البيطار أنّ على القيادة استكمال تقييم التخزين، والتحقّق من عزل المواد، ومتابعة إخراجها. وكان يمكنها تنبيه وزير الدفاع أو طلب قرار من مجلس الوزراء أو الاستعانة بشركة متخصّصة. فمحدودية قدرات إحدى مديريات الجيش لا تستنفد ما هو متاح للمؤسّسة ككلّ."
         ],
         "pages": "1369-1373"
-      },
-      {
-        "heading": [
-          "Eleven days later",
-          "بعد أحد عشر يوماً"
-        ],
-        "body": [
-          "On 18 April the Army officer responsible for port security, Marwan Eid, warned that the nitrate was still there as a ship carrying ammunition for the Army was due to arrive. That warning is central to Bitar’s case about who in the command knew the danger persisted.",
-          "في ١٨ نيسان، حذّر رئيس جهاز أمن المرفأ في الجيش مروان عيد من أنّ النيترات لا تزال في مكانها فيما يُنتظر وصول سفينة تحمل ذخائر للجيش. ولهذا التحذير دور أساسي في تحديد مَن علم في القيادة باستمرار الخطر."
-        ],
-        "pages": "512-515,1369,1379-1380",
-        "callout": true
       }
     ]
   },
@@ -706,15 +666,25 @@ export const questions = [
       },
       {
         "heading": [
-          "Why the workers had different outcomes",
-          "لماذا اختلف مصير العمّال؟"
+          "Why two workers faced trial and a third did not",
+          "لماذا أُحيل عاملان إلى المحاكمة ومُنعَت المحاكمة عن الثالث؟"
         ],
         "body": [
-          "Khodr said he did not know exactly what was inside. Bitar found the warnings sufficient and sent him and the welder to trial, along with Chibli and the company. He barred trial for Raed al-Ahmad, whose work was confined to patching holes in the walls. Bitar holds Salim Chibli responsible for failing to enforce the agreed precautions. He also charges the company because Chibli and the two men carrying out the welding acted on its behalf.",
-          "قال خضر إنّه لم يكن يعرف طبيعة البضائع بالتحديد. واعتبر البيطار التحذيرات كافية فأحاله واللحّام إلى المحاكمة مع شبلي والشركة. ومنع المحاكمة عن رائد الأحمد الذي اقتصر عمله على سدّ الفجوات في الجدران. ويحمّل سليم شبلي مسؤولية عدم فرض تدابير الوقاية المتّفق عليها. واتّهم الشركة أيضاً لأنّ شبلي والعاملَين اللذين نفّذا أعمال التلحيم تصرّفوا باسمها ولحسابها."
+          "Khodr al-Ahmad said he did not know exactly what the warehouse held. Bitar found that the warnings gave him and Ahmad al-Rajab enough information to foresee a fire or explosion. He sent both men to trial. The third worker, Raed al-Ahmad, patched holes in the walls. Bitar found no evidence that Raed decided to weld door 3 or helped weld it, and he barred trial for him.",
+          "قال خضر الأحمد إنّه لم يعرف بالتحديد ما كان داخل العنبر. ورأى البيطار أنّ التحذيرات كانت كافية ليتوقّع خضر الأحمد وأحمد الرجب احتمال نشوب حريق أو وقوع انفجار، فأحالهما إلى المحاكمة. أمّا العامل الثالث رائد الأحمد فاقتصر عمله على سدّ الفجوات في الجدران. ولم يجد البيطار دليلاً على مشاركته في قرار تلحيم الباب ٣ أو في التلحيم نفسه، فقرّر منع المحاكمة عنه."
         ],
-        "pages": "1481-1483,1521-1522",
-        "callout": true
+        "pages": "1482-1483,1509,1521-1522"
+      },
+      {
+        "heading": [
+          "Why the charges also reached Chibli and his company",
+          "لماذا شمل الاتّهام شبلي وشركته؟"
+        ],
+        "body": [
+          "Bitar says Salim Chibli knew the danger from sparks and had agreed to have the doors removed for repair. He failed to ensure the crew followed that precaution. Bitar also charged Chibli Contracting because Chibli, the foreman, and the welder were acting on the company’s behalf.",
+          "يرى البيطار أنّ سليم شبلي كان يعرف خطر الشرر وتعهّد بفكّ الأبواب قبل تصليحها، ثمّ لم يتأكّد من التزام العمّال بهذا الاحتياط. وشمل الاتّهام شركة شبلي للتعهّدات لأنّ شبلي ورئيس الورشة واللحّام تصرّفوا باسمها ولحسابها."
+        ],
+        "pages": "1479-1483,1521-1522"
       }
     ]
   },
@@ -764,14 +734,14 @@ export const questions = [
       },
       {
         "heading": [
-          "What remains uncertain",
-          "ما الذي بقي غير محسوم؟"
+          "How certain is the link to welding?",
+          "ما مدى اليقين بأنّ التلحيم أشعل الحريق؟"
         ],
         "body": [
-          "The experiment reproduced the passage of sparks. No recording captures the first ignition. The French experts could not entirely exclude a discarded cigarette or deliberate ignition on technical evidence alone. Bitar reaches a firmer conclusion by weighing the witness accounts and the sequence of events as well.",
-          "أعادت التجربة إظهار عبور الشرر. ولا يوثّق أيّ تسجيل لحظة الاشتعال الأولى. ولم يستطع الفرنسيون استبعاد عقب سيجارة أو فعل متعمّد بصورة تامّة بالاستناد إلى الدليل الفنّي وحده. وجزم البيطار بسبب الحريق بعد أن ضمّ إلى هذا الدليل شهادات الحاضرين وتسلسل الوقائع."
+          "The experiment showed that sparks could enter the warehouse. No recording shows what first caught fire on 4 August. The French experts favoured a welding accident, although the physical evidence alone could not entirely exclude a discarded cigarette or a deliberate act. Bitar also weighed the witnesses’ accounts of when and where smoke appeared and concluded that welding sparks started the fire.",
+          "أثبتت التجربة أنّ شرر التلحيم يستطيع العبور إلى داخل العنبر. ولا يُظهر أيّ تسجيل ما اشتعل أوّلاً في ٤ آب. ورجّح الخبراء الفرنسيون وقوع حادث أثناء التلحيم، مع تعذّر استبعاد عقب سيجارة أو فعل متعمّد تماماً بالاستناد إلى الأدلّة المادّية وحدها. وأخذ البيطار أيضاً بشهادات من رأوا الدخان وبما حدّدوه من وقت ومكان لظهوره، وخلص إلى أنّ شرر التلحيم أشعل الحريق."
         ],
-        "pages": "1022,1027,1068",
+        "pages": "1001-1007,1022-1027,1068,1086",
         "callout": true
       }
     ]
@@ -804,10 +774,10 @@ export const questions = [
           "نحو السادسة و٧ دقائق و٤٥ ثانية مساءً · الانفجار الأوّل"
         ],
         "body": [
-          "Videos from the silos and surrounding buildings show rapid flashes near doors 7 and 8. Bitar places the first major explosion there. It tore through parts of the roof and brought down the upper section of the wall facing Mar Mikhael. Air rushed into the building, and the flames intensified sharply.",
-          "تُظهر تسجيلات من الإهراءات والأبنية المحيطة ومضات متسارعة عند البابين ٧ و٨. وفي تلك المنطقة يحدّد البيطار موقع الانفجار الكبير الأوّل. تمزّقت أجزاء من السقف وسقط القسم العلوي من الجدار المواجه لمار مخايل، فتدفّق الهواء إلى العنبر واشتدّت النيران بسرعة."
+          "Videos from the silos and surrounding buildings show rapid flashes near doors 7 and 8. Bitar places the first major explosion there. It tore through parts of the roof and brought down the upper section of the wall facing Mar Mikhael. Air rushed into the building, and the flames intensified sharply. An Information Division report suggested that firefighters had let the air in by opening the main door. Bitar says the evidence confirmed the collapse of the wall but left it unclear whether the firefighters had managed to open the door.",
+          "تُظهر تسجيلات من الإهراءات والأبنية المحيطة ومضات متسارعة عند البابين ٧ و٨. وفي تلك المنطقة يحدّد البيطار موقع الانفجار الكبير الأوّل. تمزّقت أجزاء من السقف وسقط القسم العلوي من الجدار المواجه لمار مخايل، فتدفّق الهواء إلى العنبر واشتدّت النيران بسرعة. وطرح تقرير لشعبة المعلومات احتمال دخول الهواء نتيجة فتح الإطفائيين الباب الرئيسي. وأوضح البيطار أنّ فتح الباب لم يثبت، فيما وثّقت الأدلّة انهيار الجزء العلوي من الجدار."
         ],
-        "pages": "736-740,1035-1037,1072"
+        "pages": "734-740,979,1035-1037,1072"
       },
       {
         "heading": [
@@ -819,18 +789,6 @@ export const questions = [
           "تناقش التقارير الفنّية التي يعرضها البيطار أثر موجة الصدمة من الانفجار الأوّل وارتفاع الحرارة بعد التعرّض الطويل للنار. وفي تسلسله للأحداث اشتدّ الحريق بسرعة ثمّ انفجر قسم كبير من النيترات، فدُمّر العنبر وجزء كبير من الرصيف ٩ وغمرت مياه البحر الحفرة."
         ],
         "pages": "740,1040-1041,1053-1054,1072-1074"
-      },
-      {
-        "heading": [
-          "Did the firefighters let air in by opening the door?",
-          "هل دخل الهواء بسبب فتح الإطفائيين للباب؟"
-        ],
-        "body": [
-          "One technical account suggested that explanation. Bitar says the evidence did not establish that the firefighters opened the door. The damage to the building after the first blast provided another documented route for air to enter.",
-          "طرح أحد التقارير الفنّية هذا التفسير. لكنّ البيطار أوضح أنّ فتح الإطفائيين للباب لم يثبت. أمّا تضرّر المبنى بعد الانفجار الأوّل فوفّر منفذاً آخر موثّقاً لدخول الهواء."
-        ],
-        "pages": "979,1072",
-        "callout": true
       }
     ]
   },
@@ -851,8 +809,8 @@ export const questions = [
           "ماذا عن صوت الطائرة الذي وصفه شهود؟"
         ],
         "body": [
-          "Civil aviation reported no aircraft detected over Beirut or its surroundings between 5 and 6:10 p.m. It placed the nearest hostile aircraft 28 nautical miles south of the port. The Navy reported no sea-to-land missile track. Analysts compared the sound in two videos and found that the roar grew louder as the flames intensified. They attributed it to the fire.",
-          "أفاد الطيران المدني بأنّ الرادارات لم ترصد طائرة فوق بيروت أو محيطها بين الخامسة والسادسة وعشر دقائق مساءً. وكانت أقرب طائرة معادية على بُعد ٢٨ ميلاً بحرياً جنوب المرفأ. ولم ترصد البحرية مسار صاروخ من البحر نحو البرّ. وقارن الفنّيون الصوت في تسجيلين، فوجدوا أنّ الدويّ يعلو مع اشتداد اللهب وعزوه إلى الحريق."
+          "Civil aviation reported no aircraft detected over Beirut or its surroundings between 5 and 6:10 p.m. It placed the nearest hostile aircraft 28 nautical miles south of the port and explained that small drones transmitting no identifying signal could escape radar detection. The Navy reported no sea-to-land missile track. Analysts compared the sound in two videos. The roar grew louder as the flames intensified, leading them to attribute it to the fire.",
+          "أفاد الطيران المدني بأنّ الرادارات لم ترصد طائرة فوق بيروت أو محيطها بين الخامسة والسادسة وعشر دقائق مساءً، وأنّ أقرب طائرة معادية كانت على بُعد ٢٨ ميلاً بحرياً جنوب المرفأ. وأوضح أنّ المسيّرات الصغيرة التي لا ترسل إشارة تعريف قد لا تظهر على تلك الرادارات. ولم ترصد البحرية مسار صاروخ من البحر نحو البرّ. وقارن الفنّيون الصوت في تسجيلين، فوجدوا أنّ الدويّ يعلو مع اشتداد اللهب وعزوه إلى الحريق."
         ],
         "pages": "955-957,975-979"
       },
@@ -873,22 +831,10 @@ export const questions = [
           "لماذا استبعد البيطار الحريق المتعمّد؟"
         ],
         "body": [
-          "He examined the workers’ movements, permits, and departure, the locked doors, and the absence of a suspicious person on a subsequent patrol. He also reasoned that a small fire that might be put out before reaching the nitrate was an unpredictable way to cause a major explosion. That last point is his inference about intent.",
-          "راجع البيطار تحرّكات العمّال وتصاريحهم ومغادرتهم وإقفال الأبواب وعدم رصد شخص مشبوه خلال جولة لاحقة. ورأى أيضاً أنّ حريقاً صغيراً يمكن إخماده قبل بلوغ النيترات وسيلة يصعب على من يريد تفجير العنبر أن يضمن نتيجتها. وهذه النقطة الأخيرة استنتاج منه بشأن النيّة."
+          "The French experts considered arson unlikely but could not rule it out on technical evidence alone. Bitar also examined the workers’ movements, their permits, the locked doors, and a patrol that found nobody acting suspiciously after the workers left. He reasoned that anyone planning to blow up the warehouse would have had to rely on a small fire spreading to the nitrate before anyone put it out.",
+          "لم يرجّح الخبراء الفرنسيون افتعال الحريق، لكنّهم لم يستطيعوا استبعاده تماماً بالأدلّة الفنّية وحدها. وراجع البيطار أيضاً تحرّكات العمّال وتصاريحهم وإقفال الأبواب، وأخذ في الاعتبار أنّ الدورية لم ترصد شخصاً مشبوهاً بعد مغادرتهم. ورأى أنّ من يخطّط لتفجير العنبر بهذه الطريقة كان سيُعوّل على امتداد حريق صغير إلى النيترات قبل أن يتمكّن أحد من إخماده."
         ],
         "pages": "992-997,1022"
-      },
-      {
-        "heading": [
-          "Two limits the experts recorded",
-          "تحفّظان وردا في التقارير"
-        ],
-        "body": [
-          "Civil aviation said small drones that did not transmit an identifying signal could escape those radars. The French experts could not entirely exclude arson on technical grounds alone. Neither qualification is evidence that a drone or an arsonist caused the fire.",
-          "أوضح الطيران المدني أنّ المسيّرات الصغيرة التي لا ترسل إشارة تعريف قد لا تظهر على تلك الرادارات. وتعذّر على الفرنسيين استبعاد افتعال الحريق كليّاً بالأدلّة الفنّية وحدها. ولا يشكّل أيّ من هذين التحفّظين دليلاً على أنّ مسيّرة أو فاعلاً متعمّداً أشعل الحريق."
-        ],
-        "pages": "978,1022",
-        "callout": true
       }
     ]
   },
@@ -938,15 +884,14 @@ export const questions = [
       },
       {
         "heading": [
-          "What Bitar believes could have changed the outcome",
-          "متى كان التدخّل ممكناً برأي البيطار؟"
+          "When could the fire still have been contained?",
+          "متى كان احتواء الحريق ممكناً؟"
         ],
         "body": [
-          "He says a team on standby during repairs, with immediate access and equipment ready, could have contained the early fire. By about 6 p.m. he considers control virtually impossible. His criticism concerns the time lost before the city crew arrived.",
-          "يرى البيطار أنّ فريقاً متأهّباً أثناء التصليحات، تتوافر له وسيلة الدخول فوراً والمعدّات الجاهزة، كان يستطيع احتواء الحريق في بدايته. وبحلول السادسة تقريباً باتت السيطرة عليه شبه مستحيلة في تقديره. ويتناول انتقاده الوقت الضائع قبل وصول فوج بيروت."
+          "Bitar places the opportunity to intervene at the start of the fire. He says the port could have had a crew on standby during the repairs, ready to open the warehouse and reach the flames while the fire was small. By about 6 p.m., when the city brigade was responding, he considers it virtually impossible to bring the fire under control.",
+          "يحدّد البيطار فرصة التدخّل في الدقائق الأولى للحريق. ويرى أنّ المرفأ كان يستطيع إبقاء فريق على أهبة الاستعداد أثناء التصليحات، جاهزاً لفتح العنبر والوصول إلى النار وهي في بدايتها. وبحلول السادسة تقريباً، حين كان فوج إطفاء بيروت يلبّي النداء، كانت السيطرة على الحريق قد أصبحت شبه مستحيلة في تقديره."
         ],
-        "pages": "997,1127-1128,1316",
-        "callout": true
+        "pages": "997,1127-1128,1316"
       }
     ]
   },
@@ -985,14 +930,15 @@ export const questions = [
       },
       {
         "heading": [
-          "When did Bitar charge someone with negligence instead?",
-          "متى أخذ البيطار بالمسؤولية عن الإهمال؟"
+          "When did Bitar bring a negligence charge instead?",
+          "متى وجّه البيطار تهمة التسبّب بالوفاة عن إهمال؟"
         ],
         "body": [
-          "Consider Marwan Kaaki, who ran the port’s security and safety service in 2018 and 2019. Bitar found no proof that Kaaki knew the explosive nitrate was there. But Kaaki knew the warehouse was designated for dangerous goods and had a duty to inspect it. Bitar says his failure to do so allowed the dangerous conditions to persist. The charges against him include unintentional homicide under Article 564.",
-          "تولّى مروان كعكي رئاسة مصلحة الأمن والسلامة في المرفأ بالإنابة في عامَي ٢٠١٨ و٢٠١٩. ولم يجد البيطار دليلاً على علمه بوجود النيترات المتفجّرة. لكنّ كعكي كان يعرف أنّ العنبر مخصّص للمواد الخطرة، وكان من واجبه الكشف عليه. ورأى البيطار أنّ تقصيره سمح باستمرار ظروف التخزين الخطرة، فظنّ فيه بجرائم منها التسبّب بالوفاة عن غير قصد بموجب المادّة ٥٦٤."
+          "Marwan Kaaki ran the port’s security and safety service in 2018 and 2019. Bitar found no proof that Kaaki knew the explosive nitrate was in the warehouse. He did find that Kaaki had a duty to inspect a building reserved for dangerous goods and that his failure to do so allowed the unsafe conditions to persist. On that basis, Bitar charged him with unintentional homicide under Article 564.",
+          "تولّى مروان كعكي رئاسة مصلحة الأمن والسلامة في المرفأ بالإنابة في عامَي ٢٠١٨ و٢٠١٩. ولم يجد البيطار دليلاً على علمه بوجود النيترات المتفجّرة في العنبر. لكنّه اعتبر أنّ من واجب كعكي الكشف على عنبر مخصّص للمواد الخطرة، وأنّ تقصيره سمح باستمرار ظروف التخزين غير الآمنة. وعلى هذا الأساس ظنّ فيه بالتسبّب بالوفاة عن غير قصد بموجب المادّة ٥٦٤."
         ],
-        "pages": "1163-1165,1505,1524"
+        "pages": "1163-1165,1505,1524",
+        "callout": true
       },
       {
         "heading": [
@@ -1007,26 +953,14 @@ export const questions = [
       },
       {
         "heading": [
-          "Why does the opening page mention August 2020?",
-          "لماذا يرد تاريخ آب ٢٠٢٠ في الصفحة الأولى؟"
+          "How to tell who was sent to trial",
+          "كيف نعرف من أُحيل إلى المحاكمة؟"
         ],
         "body": [
-          "The public prosecutor began criminal proceedings on 14 August 2020. The first pages recount the accusations made during the investigation. On 21 December 2026 Bitar decided which accusations should go to trial. A name on an early list tells you that the person faced an accusation at that stage. The orders at the end tell you what became of it.",
-          "حرّك النائب العام الدعوى العامة في ١٤ آب ٢٠٢٠. وتعرض الصفحات الأولى الادّعاءات التي وُجّهت خلال التحقيق. وفي ٢١ كانون الأول ٢٠٢٦ حدّد البيطار ما يستوجب الإحالة إلى المحاكمة. فوجود الاسم في إحدى اللوائح الأولى يبيّن أنّ ادّعاءً وُجّه إلى الشخص في تلك المرحلة. أمّا مصير الادّعاء فيظهر في البنود الختامية للقرار."
+          "The opening pages describe the proceedings the public prosecutor began on 14 August 2020. To see which charges Bitar decided to pursue, look at the orders at the end of his decision of 21 December 2026. He barred trial for some people named earlier. Under order 81, those facing the remaining charges stand trial before the Judicial Council, which decides whether the charges are proved.",
+          "تبدأ الصفحات الأولى بعرض ادّعاء النائب العام في ١٤ آب ٢٠٢٠. ولمعرفة مصير التهم، يمكن الرجوع إلى البنود الختامية لقرار البيطار الصادر في ٢١ كانون الأول ٢٠٢٦. فقد منع المحاكمة عن عدد ممّن سبق الادّعاء عليهم. وبموجب البند ٨١ أحال المتّهمين بالجنايات والمظنون فيهم بالجنح إلى المجلس العدلي للمحاكمة، وهو الذي يفصل في ثبوت التهم."
         ],
-        "pages": "1-3,1509,1524-1525"
-      },
-      {
-        "heading": [
-          "An indictment is a decision to go to trial",
-          "الاتّهام والإدانة مرحلتان مختلفتان"
-        ],
-        "body": [
-          "Bitar draws a line at unloading. He says arriving in Beirut did not make unsafe storage inevitable, and he barred trial for the ship’s captain. Order 81 sends those indicted or charged to the Judicial Council for trial. Their guilt remains for that court to decide.",
-          "يضع البيطار حدّاً فاصلاً عند التفريغ. فوصول السفينة إلى بيروت لم يجعل التخزين الخطر حتميّاً، وقد منع المحاكمة عن قبطانها. وبموجب البند ٨١ أحال المتّهمين بالجنايات والمظنون فيهم بالجنح إلى المجلس العدلي للمحاكمة. ويعود للمجلس الفصل في إدانتهم."
-        ],
-        "pages": "1087,1494-1495,1524",
-        "callout": true
+        "pages": "1-3,1509-1510,1524-1525"
       }
     ]
   },
@@ -1076,15 +1010,14 @@ export const questions = [
       },
       {
         "heading": [
-          "What about the meeting on 28 July 2020?",
-          "ماذا عن اجتماع ٢٨ تموز ٢٠٢٠؟"
+          "Did the warning reach Joseph Aoun at the Higher Defence Council?",
+          "هل طُرح الموضوع أمام جوزاف عون في المجلس الأعلى للدفاع؟"
         ],
         "body": [
-          "The prosecution’s account, reproduced in the indictment, says Joseph Aoun attended the Higher Defence Council meeting without knowing about the nitrate. Several people present knew of it. Nobody raised it. Bitar’s reasoning turns on the evidence of personal knowledge. The Army’s earlier correspondence showed what had reached Kahwaji, but it did not establish that the same warning had reached Joseph Aoun.",
-          "تفيد مطالعة النيابة العامة الواردة في القرار بأنّ جوزاف عون حضر اجتماع المجلس الأعلى للدفاع من دون أن يكون على علم بوجود النيترات. وكان عدد من الحاضرين يعلمون بالأمر ولم يطرحه أحد. ويركّز البيطار على ما ثبت من علم كلّ شخص بالخطر. فمراسلات الجيش السابقة بيّنت ما وصل إلى قهوجي، ولم تثبت وصول التحذير نفسه إلى جوزاف عون."
+          "The prosecution’s account, reproduced in the indictment, says Joseph Aoun attended the Higher Defence Council meeting on 28 July 2020 without knowing about the nitrate. Several other participants knew of the danger, but nobody raised it. The meeting therefore gave Bitar no basis to conclude that the warning had reached Joseph Aoun.",
+          "تفيد مطالعة النيابة العامة الواردة في القرار بأنّ جوزاف عون حضر اجتماع المجلس الأعلى للدفاع في ٢٨ تموز ٢٠٢٠ من دون أن يكون على علم بوجود النيترات. وكان عدد من الحاضرين يعرفون بالخطر، لكنّ أحداً لم يطرح الموضوع. لذلك لم يثبت من حضور جوزاف عون الاجتماع أنّ التحذير وصل إليه."
         ],
-        "pages": "1088,1392-1394,1503-1504",
-        "callout": true
+        "pages": "1088,1392-1394,1503-1504"
       }
     ]
   },
@@ -1149,10 +1082,10 @@ export const questions = [
           "هل اتّهم البيطار ميشال عون؟"
         ],
         "body": [
-          "No. The prosecution raised possible unintentional homicide, injury, and breach of duty. In order 83 Bitar sent Parliament the warning, the testimony of State Security chief Tony Saliba, and the presidency’s statement. He left the assessment of the evidence and any decision to charge to Parliament.",
-          "كلا. أثارت النيابة العامة احتمال القتل والإيذاء غير المقصودين والإخلال بواجبات الوظيفة. وفي البند ٨٣ أرسل البيطار إلى مجلس النواب تقرير التحذير وإفادة مدير عام أمن الدولة طوني صليبا وبيان الرئاسة. وترك للمجلس تقدير الأدلّة واتخاذ قرار الاتّهام من عدمه."
+          "No. The prosecution raised the possibility of unintentional homicide, unintentional injury, and breach of duty. In order 83 Bitar sent Parliament State Security’s warning of 20 July 2020, the testimony of its director, Tony Saliba, and the presidency’s statement about Aoun’s response. He left it to Parliament to assess that evidence and decide whether to bring charges.",
+          "كلا. أثارت النيابة العامة احتمال التسبّب بالوفاة والإيذاء عن غير قصد والإخلال بواجبات الوظيفة. وفي البند ٨٣ أحال البيطار إلى مجلس النواب ثلاثة مستندات هي تقرير أمن الدولة التحذيري المؤرّخ في ٢٠ تموز ٢٠٢٠، وإفادة المدير العام لأمن الدولة طوني صليبا، وبيان رئاسة الجمهورية عمّا فعله عون بعد تلقّي التحذير. وترك للمجلس تقدير الأدلّة والبتّ في الاتّهام."
         ],
-        "pages": "1505,1525",
+        "pages": "1503-1505,1525",
         "callout": true
       }
     ]
@@ -1203,15 +1136,25 @@ export const questions = [
       },
       {
         "heading": [
-          "What a warning can and cannot settle",
-          "هل يكفي رفع كتاب؟"
+          "What the Customs directors could do",
+          "ما الذي كان في وسع مديرَي الجمارك فعله؟"
         ],
         "body": [
-          "Customs directors Shafic Merhi and Badri Daher had wider powers than Brax. Bitar says they could decide how to dispose of the stock and seek the court’s permission to carry that decision out. He indicted both directors, Brax, and Naddaf on charges including intentional homicide. In each case he treats knowledge of the danger, combined with the failure to use available powers, as evidence that the official accepted the risk of deaths. The trial court must assess that inference for each person.",
-          "كانت صلاحيات مديرَي الجمارك شفيق مرعي وبدري ضاهر أوسع من صلاحيات البركس. ويرى البيطار أنّهما كانا يستطيعان تقرير مصير البضاعة وطلب الإذن من القضاء لتنفيذ القرار. واتّهم المديرَين والبركس والندّاف بجرائم منها القتل القصدي. واستدلّ من علم كلّ منهم بالخطر وإحجامه عن استعمال صلاحياته على قبوله بالمخاطرة بحياة الناس. ويبقى على محكمة الأساس تقييم هذا الاستنتاج بالنسبة إلى كلّ منهم."
+          "Customs directors Shafic Merhi and Badri Daher had wider powers than Brax. Bitar says each could have decided during his term to sell, destroy, or re-export the nitrate. The next step would have been to ask the court to release the goods from its custody so Customs could carry out that decision.",
+          "كانت صلاحيات مديرَي الجمارك شفيق مرعي وبدري ضاهر أوسع من صلاحيات البركس. ويرى البيطار أنّه كان باستطاعة كلّ منهما، خلال ولايته، أن يقرّر بيع النيترات أو إتلافها أو إعادة تصديرها، ثمّ يطلب من القضاء رفع الحراسة القضائية عن البضاعة ليتسنّى للجمارك تنفيذ القرار."
         ],
-        "pages": "1085,1088-1089,1269-1273,1292-1294,1514-1515,1520",
-        "callout": true
+        "pages": "1269-1273,1292-1294,1464-1466"
+      },
+      {
+        "heading": [
+          "Why Bitar charged all four with intentional homicide",
+          "لماذا اتّهم البيطار الأربعة بالقتل القصدي؟"
+        ],
+        "body": [
+          "For Bitar, the warnings help establish that the officials understood the danger. He then considers what each could have done to protect people. He infers from their failure to take those steps that they accepted the risk that people might die. The Judicial Council must decide whether the evidence supports that conclusion for each man.",
+          "استدلّ البيطار من التحذيرات على علم المسؤولين بالخطر. ثمّ بحث في ما كان يستطيع كلّ منهم فعله لحماية الناس، واستنتج من إحجامهم عن اتّخاذ تلك التدابير أنّهم قَبِلوا بالمخاطرة بحياة الناس. ويعود إلى المجلس العدلي أن يقرّر ما إذا كانت الأدلّة تؤيّد هذا الاستنتاج بالنسبة إلى كلّ منهم."
+        ],
+        "pages": "1085,1088-1089,1514-1515,1520,1524"
       }
     ]
   }
