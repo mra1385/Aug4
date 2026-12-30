@@ -1,6 +1,6 @@
 import { ar, t, fmt, layout, byId, icon, refs, cite, person, caseLink } from './feature.js?v=5504bb3e23'
 import { normalize } from './search.js'
-import { questions } from './questions.js?v=37a9626feb'
+import { questions } from './questions.js?v=bfb8ecee44'
 
 const local = pair => pair[ar ? 1 : 0]
 const title = t('Frequently asked questions', 'أسئلة شائعة')
@@ -14,24 +14,24 @@ const topics = [
 const related = {
   destination: [person(70,'Savaro BVI','سافارو'), person(75,'FEM','الشركة الموزمبيقية')],
   beirut: [person(94,'Tarek Shaath','طارق شعث'), person(86,'Mohammad Hantass','محمد حنتس')],
-  'planned-arrival': [person(73,'Igor Grechushkin','إيغور غريتشوشكين'), caseLink('beirut','The Jordanian team','الفريق الأردني')],
+  'planned-arrival': [person(73,'Igor Grechushkin','إيغور غريتشوشكين'), caseLink('beirut','The Jordanian team','الفريق الأردني'), person(135,'Marina Psyllou','مارينا بسيلّو')],
   stranded: [person(73,'Igor Grechushkin','إيغور غريتشوشكين'), person(7,'Borys Prokoshev','بوريس بروكوشيف'), caseLink('stranded','The ship is stranded','تعذّر الإبحار')],
   hezbollah: [questionLink(7,'Access to the warehouse','دخول العنبر'), questionLink(8,'Blast estimates','تقديرات الكمية')],
-  syria: [person(69,'Volodymyr Verbonol','فولوديمير فيربونول'), questionLink(1,'The original sale','البيع الأصلي')],
-  'missing-bags': [questionLink(8,'How much exploded?','كم طنّاً انفجر؟'), caseLink('security','State Security’s investigation','تحقيق أمن الدولة')],
+  syria: [person(69,'Volodymyr Verbonol','فولوديمير فيربونول'), questionLink(1,'The original sale','البيع الأصلي'), person(136,'Joseph al-Qareh','جوزيف القارح')],
+  'missing-bags': [questionLink(8,'How much exploded?','كم طنّاً انفجر؟'), caseLink('security','State Security’s investigation','تحقيق أمن الدولة'), person(97,'Houssam Haidar Ahmad','حسام حيدر أحمد'), person(138,'Joseph Eid','جوزيف عيد')],
   quantity: [questionLink(7,'The photographic evidence','الأدلّة المصوّرة'), questionLink(14,'The two explosions','الانفجاران')],
-  warehouse: [person(4,'Jad Maalouf','جاد معلوف'), person(13,'Hassan Koraytem','حسن قريطم'), person(16,'Mustafa Farshoukh','مصطفى فرشوخ')],
-  removal: [person(32,'Shafic Merhi','شفيق مرعي'), person(33,'Badri Daher','بدري ضاهر'), caseLink('warnings','Attempts at removal','محاولات الإخراج')],
-  army: [person(11,'Dory Fajloun','دوري فجلون'), person(48,'Marwan Eid','مروان عيد'), questionLink(18,'Army commanders','قائدا الجيش')],
-  repairs: [person(66,'Chibli Contracting','شركة شبلي'), person(64,'Nayla al-Hajj','نايلة الحاج'), person(65,'Salim Chibli','سليم شبلي')],
-  welding: [person(67,'Khodr al-Ahmad','خضر الأحمد'), person(68,'Ahmad al-Rajab','أحمد الرجب'), caseLink('fire','4 August timeline','تسلسل أحداث ٤ آب')],
-  explosions: [questionLink(8,'Blast estimates','تقديرات الكمية'), questionLink(16,'The emergency response','الاستجابة للحريق')],
+  warehouse: [person(4,'Jad Maalouf','جاد معلوف'), person(13,'Hassan Koraytem','حسن قريطم'), person(16,'Mustafa Farshoukh','مصطفى فرشوخ'), person(17,'Sami Hussein','سامي حسين')],
+  removal: [person(32,'Shafic Merhi','شفيق مرعي'), person(33,'Badri Daher','بدري ضاهر'), caseLink('warnings','Attempts at removal','محاولات الإخراج'), person(5,'Carla Chouah','كارلا شواح')],
+  army: [person(11,'Dory Fajloun','دوري فجلون'), person(48,'Marwan Eid','مروان عيد'), questionLink(18,'Army commanders','قائدا الجيش'), person(109,'Ziad Chammas','زياد الشمّاس')],
+  repairs: [person(66,'Chibli Contracting','شركة شبلي'), person(64,'Nayla al-Hajj','نايلة الحاج'), person(65,'Salim Chibli','سليم شبلي'), person(6,'Raed al-Ahmad','رائد الأحمد')],
+  welding: [person(67,'Khodr al-Ahmad','خضر الأحمد'), person(68,'Ahmad al-Rajab','أحمد الرجب'), caseLink('fire','4 August timeline','تسلسل أحداث ٤ آب'), person(132,'Imad al-Turkmani','عماد التركماني')],
+  explosions: [questionLink(8,'Blast estimates','تقديرات الكمية'), questionLink(16,'The emergency response','الاستجابة للحريق'), person(99,'Miguel Eid','ميغيل عيد')],
   attack: [questionLink(13,'The welding evidence','أدلّة التلحيم'), caseLink('evidence','The forensic evidence','الأدلّة الفنّية')],
-  firefighters: [caseLink('fire','4 August timeline','تسلسل أحداث ٤ آب'), questionLink(14,'The two explosions','الانفجاران')],
-  intent: [person(76,'Marwan Kaaki','مروان كعكي'),`<a href="people.html#law">${t('How the charges work','الأساس القانوني للتهم')}</a>`,questionLink(20,'The duty to act','واجب التدخّل')],
+  firefighters: [caseLink('fire','4 August timeline','تسلسل أحداث ٤ آب'), questionLink(14,'The two explosions','الانفجاران'), person(140,'Rabah Abu Ghaida','رباح أبو غيدا'), person(139,'Ibrahim Chibli','إبراهيم شبلي')],
+  intent: [person(76,'Marwan Kaaki','مروان كعكي'),`<a href="people.html#law">${t('How the charges work','الأساس القانوني للتهم')}</a>`,questionLink(20,'The duty to act','واجب التدخّل'), person(20,'Adel Nassar','عادل نصار')],
   'army-command': [person(42,'Jean Kahwaji','جان قهوجي'), person(84,'Joseph Aoun','جوزاف عون'), person(46,'Antoine Salloum','أنطوان سلّوم'), person(85,'Antoine Mansour','أنطوان منصور')],
   presidents: [person(61,'Hassan Diab','حسّان دياب'), person(112,'Tammam Salam','تمّام سلام'), person(83,'Michel Aoun','ميشال عون')],
-  warnings: [person(59,'Joseph al-Naddaf','جوزيف الندّاف'), person(29,'Nehme Brax','نعمة البركس'), person(60,'Tony Saliba','طوني صليبا')]
+  warnings: [person(59,'Joseph al-Naddaf','جوزيف الندّاف'), person(29,'Nehme Brax','نعمة البركس'), person(60,'Tony Saliba','طوني صليبا'), questionLink(10,'Customs and the courts','الجمارك والقضاء')]
 }
 
 function questionLink(number,en,arabic) {

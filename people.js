@@ -1,5 +1,5 @@
 import {ar,t,layout,fmt,byId,icon,person,caseLink,cite,refs,source} from './feature.js?v=5504bb3e23'
-import {groups,profiles} from './register.js?v=ce1cb874dd'
+import {groups,profiles} from './register.js?v=420c981dac'
 
 const pick = pair=>pair[ar?1:0]
 const map=new Map(profiles.map(p=>[p.id,p]))
@@ -19,8 +19,8 @@ const section=(en,arabic,body,pages)=>`<div><h3>${t(en,arabic)}</h3><p>${body}</
 const law=`
   <div class="law-grid">
     ${section('Knowledge and a duty to act','العلم بالخطر وواجب التدخّل',
-      t('When assessing criminal responsibility, Bitar asks what the person knew about the danger to life and property, what they could do, and what they had a duty to do. He treats the risk inherent in dangerous goods as foreseeable. Reporting a danger to a superior is insufficient if the person still had independent power to reduce it.',
-        'عند بحث المسؤولية الجزائية، يسأل البيطار عمّا عرفه كلّ شخص عن الخطر على الناس والممتلكات، وما كان قادراً وملزماً بفعله. ويرى أن طبيعة البضاعة الخطرة تستوجب توقّع الضرر. ولا يكفي رفع تقرير إلى الرئيس عند بقاء صلاحية وواجب مستقلّين لدرء الخطر.'),'1085,1088-1089')}
+      t(`Bitar asks what each person knew, what they could do, and what their job required. For example, ${person(59,'Joseph al-Naddaf','جوزيف الندّاف')} warned the prosecutor that a fire could cause an explosion. Bitar used that warning as evidence of knowledge. He then examined whether Naddaf had checked that guards were in place and used his own officers to watch the building. In Bitar’s view, reporting the danger left those duties in place.`,
+        `يسأل البيطار عمّا عرفه كلّ شخص، وما كان في وسعه فعله، وما تفرضه عليه وظيفته. فمثلاً، حذّر ${person(59,'Joseph al-Naddaf','جوزيف الندّاف')} النائب العام من أنّ حريقاً قد يؤدّي إلى انفجار. واستدلّ البيطار بهذا التحذير على علمه بالخطر، ثمّ بحث في ما إذا كان الندّاف قد تحقّق من وجود حرّاس وكلّف عناصره مراقبة العنبر. وبرأي البيطار، بقيت هذه الواجبات قائمة بعد إبلاغ النيابة العامّة.`),'588-591,1085,1088-1089,1444-1447')}
     ${section('Indirect intent or negligence?','القصد الاحتمالي أم الخطأ؟',
       t(`Under Article 189, an act or omission can be intentional in law if the person foresaw a possible criminal outcome and accepted the risk, even if the result went beyond what they intended. Bitar infers acceptance from leaving a known danger in place despite a duty and power to intervene. For ${person(76,'Kaaki','كعكي')} and ${person(77,'Tfaili','طفيلي')}, he instead reasons that they should have discovered the danger.`,
         `وفق المادة ١٨٩، تُعدّ الجريمة مقصودة إذا توقّع الفاعل احتمال النتيجة الجرمية لفعله أو امتناعه وقبل بالمخاطرة، ولو تجاوزت النتيجة ما أراده. ويستدلّ البيطار على القبول من ترك خطر معلوم قائماً مع وجود صلاحية وواجب للتدخّل. أمّا بالنسبة إلى ${person(76,'Kaaki','كعكي')} و${person(77,'Tfaili','طفيلي')} فبنى تعليله على أنّه كان عليهما اكتشاف الخطر.`),'1085,1088,1164-1165,1336-1337')}
@@ -243,9 +243,9 @@ const related=[
  [127,29,30,41,31],[128,45,43,109],[129,29,30,46],[130,131,19,13,22],[131,64,65,22],
  [132,68,67,6,64],[133,134,70,69,136],[134,136,73,75],[135,69,71,73],[136,71,96,121,111],
  [137,7,26,25,8],[138,97,29,124,96],[139,140,99,100],
- [61,83,12,88],[83,60,101,102],[27,28,25,40],[59,60,62,63],[32,33,77],[31,41,77],
+ [61,83,91,90,88,12],[83,60,101,102],[27,28,25,40],[59,60,62,63],[32,33,77],[31,41,77],
  [42,84,47,43],[46,85,48],[11,49,50,51,52],[6,67,68],[75,8,82],[10,93],
- [76,14,15,23],[20,1,37,36],[19,22,21],[38,39,110],[58,12,57],[40,32,33],[24,13,18],
+ [76,14,15,23],[20,37,26,1,36],[19,22,21],[38,39,110],[58,12,57],[40,32,33],[24,13,18],
  [3,89,32],[2,31,33],[34,32,35],[43,44,45,48],[53,54,55,56,57],[58,57,56],[59,107,105,104],[104,62],
  [8,9,75,70],[90,91,61,60],[84,85,87,88],[101,102,103,88],[89,29],[92,73,74],[93,94,86,73],
  [95,8,96],[96,97,111],[98,64,22,110],[99,100,68],[108,109,5,45],[28,102,27],[23,14,21],[65,67,68],[7,10,93],
